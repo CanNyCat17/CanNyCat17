@@ -7,16 +7,16 @@
 
 关注机器人实机集成、端侧部署与开源交付。
 
-[代表作品](#代表作品) · [竞赛与项目](#竞赛与项目) · [科研成果](#科研成果) · [技术与交流](#技术与交流)
+[代表作品](#代表作品) · [竞赛与项目](#竞赛与项目) · [科研成果](#科研成果) · [技术能力](#技术能力)
 
 ## 代表作品
 
-这里展示 RDK 实习交付与竞赛实践。实习工作依托南京地瓜机器人生态开发部门开展，H-Bot 的板端部署使用该部门提供的算力与 RDK S600 开发板。
+以下为在地瓜机器人开发者生态部完成的实习交付。
 
 <table>
 <tr>
 <th width="50%" align="left"><a href="https://github.com/CanNyCat17/rdk-x5-microduck">RDK X5 Duck</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/stargazers">★ 59</a><br>机器人集成与开源复刻</th>
-<th width="50%" align="left"><a href="https://github.com/CanNyCat17/hbot-s600-deployment">地平线 H-Bot 机甲巅峰赛</a><br>竞赛项目 · RDK S600 策略部署</th>
+<th width="50%" align="left"><a href="https://github.com/CanNyCat17/hbot-s600-deployment">H-Bot · RDK S600</a><br>机器人策略部署与板端推理验证</th>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md"><img src="assets/duck-hero-20261106.png" width="100%" alt="RDK X5 Duck 实机与最新进度"></a></td>
@@ -39,7 +39,7 @@
 <td width="50%" valign="top">
 <p><strong>职责</strong> · 板端部署与推理优化</p>
 <p><strong>成果</strong> · 在 RDK S600 上完成 LeRobot π0.5 单帧 SDK 离线推理，得到 <strong>50 步 × 8 维</strong>动作序列。</p>
-<p><a href="https://github.com/CanNyCat17/hbot-s600-deployment">部署代码与验证说明</a> · <a href="https://hbot-competition.horizon.auto/">赛事官网</a></p>
+<p><a href="https://github.com/CanNyCat17/hbot-s600-deployment">部署代码与验证说明</a></p>
 <details>
 <summary>贡献与验证详情</summary>
 <p>公开了去噪速度场采集工具，以及使用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
@@ -148,17 +148,9 @@
 </tbody>
 </table>
 
-## 技术与交流
+## 技术能力
 
 **机器人集成**　Linux/Python · 舵机总线与 IMU 联调 · Web 调参与复位 · MuJoCo 仿真  
 **端侧部署**　PyTorch/ONNX · 数值校验 · RDK CPU/BPU · 视觉、图文与语音模型  
 **嵌入开发**　C/C++ · STM32/GD32 · FreeRTOS/LVGL · UART/I²C/SPI/CAN  
 **机器人应用**　ROS 2 · Jetson 视觉与导航联调 · 多机协同
-
-**合作与实习**  
-项目共建：欢迎机械、硬件电控及运动控制伙伴。  
-实习方向：嵌入式 Linux · 端侧 AI 部署 · 机器人软件。
-
-**[3773318175@qq.com](mailto:3773318175@qq.com)** · 邮件索取最新版简历 · 项目问题请提交对应仓库 Issue。
-
-<sub>更新于 2026-11-20 · 星数统计于 2026-11-19，实时数量见仓库 · 实机阶段与验证范围详见各项目仓库。</sub>
