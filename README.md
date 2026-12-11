@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md"><img src="assets/duck-hero-20261106.png" width="100%" alt="RDK X5 Duck 实机与最新进度"></a></td>
-<td width="50%" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/s600-projects-still.webp"><img src="assets/s600-projects.webp" width="100%" alt="S600 部署示意，H-Bot 输出 50 步 × 8 维动作序列，Roboto Origin 相机分割约 19.2 FPS"></picture></td>
+<td width="50%" valign="top"><img src="assets/s600-projects.svg" width="100%" alt="RDK S600 部署流程。H-Bot 单帧观测经 π0.5 离线推理输出 50 步 × 8 维动作序列。Roboto Origin 从相机与麦克风采集数据，在板端完成分割、图片问答与语音转写。"></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -55,12 +55,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/rdk-course-card-still.webp"><img src="assets/rdk-course-card.webp" width="100%" alt="双语课程示意，场记板和开发板对应 10 条中英文实板教学成片"></picture>
 <p>交付 <strong>10 条中英文实板教学成片</strong>及配套课件与样例。S100 的 GPIO/PWM、UART/I²C、SPI 三课共 6 条，X5 与 S100 的 CAN 课程共 4 条。</p>
 <p><a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">官方仓库 · SPI 课程贡献</a></p>
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/rdk-support-card-still.webp"><img src="assets/rdk-support-card.webp" width="100%" alt="板端诊断示意，通过 NVMe 启动日志和多相机同步配置排查问题"></picture>
 <p>在地瓜社区持续跟进 SDK、相机与系统问题，结合开发者提供的日志和配置给出排查步骤。</p>
 <p><a href="https://forum.d-robotics.cc/t/topic/35837/3">S600 启动日志分析</a> · 区分烧录与冷启动阶段，核对 NVMe 镜像配置。<br><a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机同步配置排查</a> · 核对触发信号、引脚映射与传感器配置。</p>
 </td>
