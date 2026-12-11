@@ -42,8 +42,8 @@
 <p><a href="https://github.com/CanNyCat17/hbot-s600-deployment">部署代码与验证说明</a></p>
 <details>
 <summary>贡献与验证详情</summary>
+<p><strong>板端验证：</strong>在 RDK S600 上通过板端 SDK 运行 LeRobot π0.5。输入一帧固定观测，单次离线推理输出 50 步动作序列，每步为 8 维动作向量。</p>
 <p>公开了去噪速度场采集工具，以及使用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
-<p>当前公开结果为单帧离线验证，板端稳定性与闭环评测待验收。</p>
 </details>
 </td>
 </tr>
