@@ -25,14 +25,14 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong>职责</strong> · Duck 项目主要负责人</p>
-<p><strong>成果</strong> · 15 轴整机集成、双电池全机载短距离前进；交付 <strong>24 章复刻手册</strong>。</p>
-<p><sub>稳定行走与 RL 实机闭环待验证。</sub></p>
+<p><strong>成果</strong> · 实现双电池全机载短距离前进、单电池站立，发布 <strong>24 章复刻手册</strong>。</p>
 <p><a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/media/20261023/onboard-short-walk.mp4">视频</a></p>
 <details>
 <summary>贡献与验证详情</summary>
-<p><strong>控制与联调：</strong>Linux/Python 控制、舵机总线与 IMU 联调，开发 Web 调参、安全复位及分阶段颈部控制。</p>
+<p><strong>双电池行走：</strong>完成 15 轴整机集成及舵机总线、IMU 联调。将 RDK X5、驱动板和双电池装到机身上，通过关节目标序列与分阶段颈部控制实现短距离前进。</p>
+<p><strong>单电池站立：</strong>完成单电池样机上电、启动与站立测试，并验证航模电池与 5 V UBEC 供电方案。<a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机照片与验证记录</a></p>
+<p><strong>控制工具：</strong>开发 Linux/Python 控制程序、Web 调参面板与安全复位功能。</p>
 <p><strong>复刻支持：</strong>机械资料与 MuJoCo 教学仿真，配套<a href="https://forum.d-robotics.cc/t/topic/35728/1">地瓜社区教程</a>。</p>
-<p><strong>验证条件：</strong>短距离成果采用目标序列与颈部时序控制；后续航模电池＋5V UBEC 供电方案已验证。<a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">最新进度与验证记录</a></p>
 <p><strong>项目来源：</strong>基于 <a href="https://github.com/pollen-robotics/microduck">Pollen Robotics MicroDuck</a> 与<a href="https://github.com/fanhao375/microduck-replica-cad">社区飞特结构</a>。</p>
 </details>
 </td>
