@@ -16,11 +16,11 @@
 <table>
 <tr>
 <th width="50%" align="left"><a href="https://github.com/CanNyCat17/rdk-x5-microduck">RDK X5 Duck</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/stargazers">★ 59</a><br>机器人集成与开源复刻</th>
-<th width="50%" align="left"><a href="https://github.com/CanNyCat17/hbot-s600-deployment">H-Bot · RDK S600</a><br>机器人策略部署与板端推理验证</th>
+<th width="50%" align="left">RDK S600<br>机器人策略与多模态感知部署</th>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md"><img src="assets/duck-hero-20261106.png" width="100%" alt="RDK X5 Duck 实机与最新进度"></a></td>
-<td width="50%" valign="top"><a href="https://github.com/CanNyCat17/hbot-s600-deployment"><img src="assets/hbot-s600-showcase.svg" width="100%" alt="H-Bot 部署示意：固定观测经 RDK S600 上的 π0.5 推理，输出 50 步、每步 8 维的动作序列"></a></td>
+<td width="50%" valign="top"><img src="assets/s600-projects.svg" width="100%" alt="S600 上分别完成策略推理与多模态感知部署"></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -37,37 +37,32 @@
 </details>
 </td>
 <td width="50%" valign="top">
-<p><strong>职责</strong> · 板端部署与推理优化</p>
-<p><strong>成果</strong> · 在 RDK S600 上完成 LeRobot π0.5 单帧 SDK 离线推理，得到 <strong>50 步 × 8 维</strong>动作序列。</p>
-<p><a href="https://github.com/CanNyCat17/hbot-s600-deployment">部署代码与验证说明</a></p>
+<p><strong>H-Bot</strong> · 完成 π0.5 单帧离线推理，输出 <strong>50 步 × 8 维</strong>动作序列。</p>
+<p><strong>Roboto Origin</strong> · YOLO 相机分割实测 120 秒，约 <strong>19.2 FPS</strong>；部署图片问答与语音转写。</p>
+<p><a href="https://github.com/CanNyCat17/hbot-s600-deployment">策略部署代码</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">感知验证报告</a></p>
 <details>
 <summary>贡献与验证详情</summary>
-<p><strong>板端验证：</strong>在 RDK S600 上通过板端 SDK 运行 LeRobot π0.5。输入一帧固定观测，单次离线推理输出 50 步动作序列，每步为 8 维动作向量。</p>
-<p>公开了去噪速度场采集工具，以及使用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
+<img src="assets/hbot-s600-showcase.svg" width="100%" alt="H-Bot 固定观测与动作序列推理">
+<p><strong>H-Bot</strong> · 通过板端 SDK 对固定观测执行 LeRobot π0.5 推理。公开去噪速度场采集工具，以及用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
+<img src="assets/s600-showcase.svg" width="100%" alt="Roboto Origin 多模态感知部署流程">
+<p><strong>Roboto Origin</strong> · 负责算法适配与板端部署，联调相机、雷达与麦克风，完成 ONNX 数值校验、S600 BPU 推理及 X5/S100 离线适配。相机分割持续运行，Qwen3-VL 图片问答与 Whisper 转写依次处理。<a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/tree/main/apps/s600_coprocessor">感知部署源码</a></p>
 </details>
 </td>
 </tr>
 <tr>
-<th width="50%" align="left"><a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600">Roboto Origin · RDK S600</a><br>多模态感知与实机部署</th>
-<th width="50%" align="left">开发者生态贡献<br>课程交付与社区支持</th>
+<th width="50%" align="left">RDK X5 / S100<br>双语课程与实板样例</th>
+<th width="50%" align="left">开发者技术支持<br>板端问题诊断</th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/tree/main/apps/s600_coprocessor"><img src="assets/s600-showcase.svg" width="100%" alt="Roboto Origin S600 多模态部署动态流程示意"></a>
-<p><strong>职责</strong> · Roboto Origin 的 S600 实机部署</p>
-<p><strong>成果</strong> · YOLO 相机分割实测 120 秒，约 <strong>19.2&nbsp;FPS</strong>。在 S600 BPU 上完成 Qwen3-VL 图片问答与 Whisper 语音转写。</p>
-<p><sub>自主导航与整机运动闭环待验收。</sub></p>
-<p><a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">验证报告</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/tree/main/apps/s600_coprocessor">源码</a></p>
-<details>
-<summary>贡献与验证详情</summary>
-<p><strong>我的贡献：</strong>负责算法适配与板端部署，联调相机、雷达、麦克风，完成 ONNX 数值校验、S600 BPU 推理及 X5/S100 离线适配。</p>
-<p><strong>运行方式：</strong>相机分割在后台持续运行。Qwen3-VL 与 Whisper 共享 BPU 资源，图片问答和语音转写请求依次处理。</p>
-</details>
+<img src="assets/rdk-course-card.svg" width="100%" alt="S100 外设课程 6 条、X5 与 S100 CAN 课程 4 条">
+<p>交付 <strong>10 条中英文实板教学成片</strong>及配套课件与样例。S100 的 GPIO/PWM、UART/I²C、SPI 三课共 6 条，X5 与 S100 的 CAN 课程共 4 条。</p>
+<p><a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">官方仓库 · SPI 课程贡献</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/rdk-ecosystem-showcase.svg" width="100%" alt="RDK 开发者生态：X5/S100 双语课程已交付，论坛技术支持持续开展。">
-<p><strong>课程交付 · 已完成</strong><br>交付所负责的 RDK X5/S100 双语课程、课件与实板样例。<br><a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ce864e93e8eaed061cebff69023e732961ea03e">课程贡献</a></p>
-<p><strong>社区支持 · 持续开展</strong><br>诊断 SDK、BPU、相机及系统问题，跟进反馈并协同研发。<br><a href="https://forum.d-robotics.cc/u/cannycat/activity/replies">社区答复</a></p>
+<img src="assets/rdk-support-card.svg" width="100%" alt="通过启动日志和相机配置定位板端问题">
+<p>在地瓜社区持续跟进 SDK、相机与系统问题，结合开发者提供的日志和配置给出排查步骤。</p>
+<p><a href="https://forum.d-robotics.cc/t/topic/35837/3">S600 启动日志分析</a> · 区分烧录与冷启动阶段，核对 NVMe 镜像配置。<br><a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机同步配置排查</a> · 核对触发信号、引脚映射与传感器配置。</p>
 </td>
 </tr>
 </table>
