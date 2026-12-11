@@ -1,125 +1,249 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
-  <title id="title">RDK S600 板端部署流程</title>
-  <desc id="desc">两条独立的部署流程。上方 H-Bot 在板端用 LeRobot π0.5 处理单帧固定观测，离线输出 50 步、每步 8 维的动作。下方 Roboto Origin 将相机和麦克风数据送入 S600，完成实例分割、图片问答和语音转写；120 秒相机分割实测约 19.2 FPS。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title description">
+  <title id="title">RDK S600 · 板端部署流程</title>
+  <desc id="description">两项独立部署的动画示意。H-Bot 的单帧固定观测通过板端 SDK 运行 LeRobot π0.5，输出 50 步、每步 8 维的动作序列。Roboto Origin 采集相机和麦克风输入，在 S600 上运行 YOLO、Qwen3-VL 和 Whisper，供 Web 展示分割、问答与转写。约 19.2 FPS 为 120 秒相机分割实测结果。</desc>
   <defs>
-    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#eaf5ff"/><stop offset=".56" stop-color="#eafbf6"/><stop offset="1" stop-color="#fff3da"/></linearGradient>
-    <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".82"/></linearGradient>
-    <linearGradient id="chip" x2="1" y2="1"><stop stop-color="#11c5a4"/><stop offset="1" stop-color="#047ca0"/></linearGradient>
-    <linearGradient id="screen" x2=".8" y2="1"><stop stop-color="#e1efff"/><stop offset="1" stop-color="#c8f1e7"/></linearGradient>
-    <linearGradient id="ribbon"><stop stop-color="#91c2ff"/><stop offset=".58" stop-color="#6cd6c0"/><stop offset="1" stop-color="#ffc885"/></linearGradient>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#64a2ad" opacity=".19"/></pattern>
-    <pattern id="cells" width="8" height="6" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="6" height="4" rx="1.3" fill="#e9a642"/></pattern>
-    <filter id="shadow" x="-15%" y="-10%" width="130%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2f6374" flood-opacity=".12"/></filter>
-    <clipPath id="sheet"><rect width="960" height="480" rx="24"/></clipPath>
-    <clipPath id="web"><rect x="700" y="286" width="206" height="65" rx="7"/></clipPath>
-    <g id="arrow" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M0 0h38m-9-8 10 8-10 8" stroke="currentColor" stroke-width="4"/>
-      <circle class="packet" cx="4" cy="0" r="5.5" fill="currentColor" stroke="#fff" stroke-width="2"/>
-    </g>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eaf4ff"/><stop offset=".43" stop-color="#f8f8ff"/><stop offset=".78" stop-color="#ecfff8"/><stop offset="1" stop-color="#fff2d7"/>
+    </linearGradient>
+    <linearGradient id="spectrum"><stop stop-color="#78aaff"/><stop offset=".43" stop-color="#9e8aff"/><stop offset=".72" stop-color="#61decc"/><stop offset="1" stop-color="#ffc773"/></linearGradient>
+    <linearGradient id="topGlass" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#fafcff"/><stop offset=".36" stop-color="#edf2ff"/><stop offset=".76" stop-color="#f5f0ff"/><stop offset="1" stop-color="#fff7ed"/></linearGradient>
+    <linearGradient id="lowGlass" x1="0" y1=".2" x2="1" y2=".7"><stop stop-color="#f6fffe"/><stop offset=".42" stop-color="#e9faf9"/><stop offset="1" stop-color="#fff8e9"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#accced"/><stop offset=".32" stop-color="white"/><stop offset=".68" stop-color="#fff"/><stop offset="1" stop-color="#b5d6dc"/></linearGradient>
+    <linearGradient id="silicon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9eebff"/><stop offset=".37" stop-color="#5f91ff"/><stop offset=".68" stop-color="#7961ef"/><stop offset="1" stop-color="#bb8ffa"/></linearGradient>
+    <linearGradient id="substrate"><stop stop-color="#5179c5"/><stop offset=".54" stop-color="#7783d5"/><stop offset="1" stop-color="#4b68b4"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#a9f3ff"/><stop offset=".43" stop-color="#81a6ff" stop-opacity=".86"/><stop offset=".47" stop-color="#d4d1ff"/><stop offset="1" stop-color="#9270ff"/></linearGradient>
+    <linearGradient id="lightwell" x2="0" y2="1"><stop stop-color="#7d67ff" stop-opacity=".14"/><stop offset=".7" stop-color="#74b6ff" stop-opacity=".75"/><stop offset="1" stop-color="#a4fffc"/></linearGradient>
+    <linearGradient id="heat"><stop stop-color="#4568f4"/><stop offset=".3" stop-color="#8374f9"/><stop offset=".53" stop-color="#d38af0"/><stop offset=".77" stop-color="#ff876f"/><stop offset="1" stop-color="#ffbb4e"/></linearGradient>
+    <linearGradient id="metal" x1=".35" y1="0" x2=".65" y2="1"><stop stop-color="#fff"/><stop offset=".32" stop-color="#ecf9fb"/><stop offset=".7" stop-color="#bcdae8"/><stop offset="1" stop-color="#80aabd"/></linearGradient>
+    <radialGradient id="lens" cx=".36" cy=".28" r=".8"><stop stop-color="#adffed"/><stop offset=".31" stop-color="#39c8d4"/><stop offset=".62" stop-color="#217a9f"/><stop offset="1" stop-color="#123d68"/></radialGradient>
+    <linearGradient id="view" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0f4ff"/><stop offset="1" stop-color="#bbf2e1"/></linearGradient>
+    <linearGradient id="fan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#50a3ff" stop-opacity="0"/><stop offset="1" stop-color="#60caff" stop-opacity=".65"/></linearGradient>
+    <linearGradient id="laser"><stop stop-color="#01c69e" stop-opacity="0"/><stop offset=".86" stop-color="#36e1aa" stop-opacity=".6"/><stop offset="1" stop-color="#d1fff0" stop-opacity=".95"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#63859f"/></pattern>
+    <pattern id="array" width="4" height="7" patternUnits="userSpaceOnUse"><rect x=".26" y=".48" width="3.48" height="6.04" rx=".9" fill="white"/></pattern>
+    <mask id="cellMask" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="56"><rect width="200" height="56" fill="url(#array)"/></mask>
+    <clipPath id="page"><rect width="960" height="480" rx="24"/></clipPath>
+    <clipPath id="observation"><rect x="64" y="139" width="124" height="61" rx="8"/></clipPath>
+    <clipPath id="matrix"><rect width="200" height="56" rx="5"/></clipPath>
+    <clipPath id="scene"><rect x="704" y="318" width="121" height="70" rx="7"/></clipPath>
+    <filter id="shadow" x="-15%" y="-25%" width="135%" height="170%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#30516c" flood-opacity=".13"/></filter>
+    <path id="top-in" d="M203 171h45c16 0 17-13 35-13h39c17 0 19 13 35 13h38" pathLength="100"/>
+    <path id="top-out" d="M549 171h43c15 0 18 12 34 12h22c15 0 17-12 32-12h12" pathLength="100"/>
+    <path id="low-in" d="M204 356h35c15 0 17-13 33-13h25c16 0 18 13 34 13h27" pathLength="100"/>
+    <path id="low-out" d="M582 356h35c15 0 18 12 32 12h4c16 0 19-12 35-12h4" pathLength="100"/>
+    <path id="tip" d="m-7-6 7 6-7 6" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="cup" d="M724 341q0-4 4-4h31q4 0 4 4l-3 23q-1 7-9 7h-13q-8 0-10-7zm39 2h6q7 0 6 7-1 6-12 7" stroke-linejoin="round"/>
   </defs>
+
   <style>
-    text { font-family: 'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif; fill:#123650; }
-    .title { font-size:44px; font-weight:800; }
-    .stage { font-size:29px; font-weight:750; }
-    .name { font-size:30px; font-weight:750; }
-    .label { font-size:24px; font-weight:650; }
-    .caption { font-size:21px; font-weight:600; fill:#406476; }
-    .packet { animation:travel 1.6s ease-in-out infinite; }
-    .read { animation:read 2.8s ease-in-out infinite alternate; }
-    .scan { animation:scan 2.4s ease-in-out infinite alternate; }
-    .model { animation:focus 4.8s ease-in-out infinite; }
-    .second { animation-delay:1.6s; }
-    .third { animation-delay:3.2s; }
-    @keyframes travel { 0% { transform:translateX(0); opacity:.25; } 25%,75% { opacity:1; } 100% { transform:translateX(29px); opacity:.25; } }
-    @keyframes read { from { transform:translateX(0); } to { transform:translateX(70px); } }
-    @keyframes scan { from { transform:translateY(0); } to { transform:translateY(55px); } }
-    @keyframes focus { 0%,32%,100% { fill-opacity:.48; } 12%,22% { fill-opacity:1; } }
-    @media (prefers-reduced-motion:reduce) { .packet,.read,.scan,.model { animation:none; } }
+    text { font-family:'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif; fill:#102f49 }
+    .hero { font-size:46px; font-weight:800; letter-spacing:-1.6px }
+    .subtitle { font-size:31px; font-weight:660; fill:#245a73 }
+    .node { font-size:28px; font-weight:730 }
+    .caption { font-size:23px; font-weight:620; fill:#36546e }
+    .metric { font-size:29px; font-weight:750 }
+    .compact { display:none }
+    .policy { fill:#354c9a }
+    .perception { fill:#076d65 }
+    .rail { fill:none; stroke-width:4; stroke-linecap:round }
+    .pulse { fill:none; stroke-linecap:round; stroke-width:6; stroke-dasharray:24 135; animation:transmit 4.4s linear infinite both }
+    .head { stroke-width:3; stroke-dasharray:3 156 }
+    .after { animation-delay:.98s }
+    .sensor { animation-delay:-1.35s }
+    .web-out { animation-delay:-.34s }
+    .acquire { animation:acquire 4.4s ease-in-out infinite both }
+    .lid { animation:lift 4.4s cubic-bezier(.4,0,.23,1) infinite both }
+    .field { transform-origin:0 28px; animation:write 4.4s cubic-bezier(.32,0,.22,1) infinite both }
+    .write-head { animation:cursor 4.4s cubic-bezier(.32,0,.22,1) infinite both }
+    .well { animation:charge 4.4s ease-in-out infinite both }
+    .active-model { animation:service 4.4s ease-in-out infinite }
+    .beam { animation:optical 4.4s ease-in-out -1.2s infinite both }
+    .mask-fill { animation:classify 4.4s ease-in-out -1.2s infinite both }
+    .wave { transform-box:fill-box; transform-origin:center; animation:voice 1.1s ease-in-out infinite alternate }
+    .focus { transform-box:fill-box; transform-origin:center; animation:focus 4.4s ease-in-out -1.2s infinite }
+    .reply { stroke-dasharray:1 1; animation:reply 4.4s ease-in-out -1.2s infinite }
+    @keyframes transmit { 0%,9%{stroke-dashoffset:25;opacity:0} 12%{opacity:1} 34%{stroke-dashoffset:-99;opacity:1} 36%,100%{stroke-dashoffset:-101;opacity:0} }
+    @keyframes acquire { 0%,5%{transform:translateY(-19px);opacity:0} 11%{opacity:1} 29%{transform:translateY(64px);opacity:1} 33%,100%{transform:translateY(64px);opacity:0} }
+    @keyframes lift { 0%,19%,74%,100%{transform:translateY(0)} 39%,53%{transform:translateY(-10px)} }
+    @keyframes charge { 0%,18%,77%,100%{opacity:0} 38%,58%{opacity:1} }
+    @keyframes service { 0%,39%,100%{opacity:.08} 13%,26%{opacity:.66} }
+    @keyframes write { 0%,46%{transform:scaleX(.025);opacity:.65} 50%{opacity:1} 77%,92%{transform:scaleX(1);opacity:1} 100%{transform:scaleX(1);opacity:0} }
+    @keyframes cursor { 0%,46%{transform:translateX(0);opacity:0} 51%{opacity:1} 77%,85%{transform:translateX(196px);opacity:1} 90%,100%{transform:translateX(196px);opacity:0} }
+    @keyframes optical { 0%,7%{transform:translateX(-35px);opacity:0} 14%{opacity:1} 69%{transform:translateX(124px);opacity:1} 72%,100%{transform:translateX(124px);opacity:0} }
+    @keyframes classify { 0%,22%{opacity:.1} 48%,80%{opacity:.86} 100%{opacity:.1} }
+    @keyframes voice { 0%{transform:scaleY(.32)} 52%{transform:scaleY(1)} 100%{transform:scaleY(.57)} }
+    @keyframes focus { 0%,72%,100%{transform:scale(1);opacity:.6} 30%{transform:scale(1.22);opacity:1} }
+    @keyframes reply { 0%,15%{stroke-dashoffset:1} 58%,100%{stroke-dashoffset:0} }
+    @media (max-width:230px) {
+      .wide { display:none }
+      .compact { display:inline }
+      .hero { font-size:49px }
+      .node { font-size:33px }
+      .metric { font-size:36px }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .pulse,.acquire,.lid,.field,.write-head,.well,.active-model,.beam,.mask-fill,.wave,.focus,.reply { animation:none }
+      .pulse,.acquire,.write-head,.beam { opacity:0 }
+      .well,.active-model { opacity:.18 }
+      .mask-fill { opacity:.7 }
+    }
   </style>
 
-  <g clip-path="url(#sheet)">
+  <g clip-path="url(#page)">
     <rect width="960" height="480" fill="url(#paper)"/>
-    <rect width="960" height="480" fill="url(#dots)"/>
-    <path d="M-75 410C203 549 349 158 604 208s273 244 459 89" fill="none" stroke="url(#ribbon)" stroke-width="64" opacity=".35"/>
-    <path d="M-75 383C203 522 349 131 604 181s273 244 459 89" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+    <rect width="960" height="480" fill="url(#grid)" opacity=".21"/>
+    <path d="M556-37c157 164 272 153 469 14M-51 448c112-79 200-46 309 72" fill="none" stroke="url(#spectrum)" stroke-width="62" opacity=".34"/>
+    <path d="M551-58c157 164 272 153 469 14M-51 423c112-79 200-46 309 72" fill="none" stroke="white" stroke-width="2.5" opacity=".83"/>
   </g>
-  <rect x="26" y="22" width="7" height="42" rx="3.5" fill="#ff9d39"/>
-  <text x="47" y="58" class="title">RDK S600<tspan dx="14" font-size="34" fill="#087b83">板端部署流程</tspan></text>
-
-  <g fill="url(#glass)" stroke="#d2e4e9" stroke-width="1.5" filter="url(#shadow)">
-    <rect x="22" y="86" width="245" height="369" rx="24"/>
-    <rect x="315" y="86" width="309" height="369" rx="24"/>
-    <rect x="672" y="86" width="266" height="369" rx="24"/>
-  </g>
-  <g class="stage" text-anchor="middle">
-    <text x="145" y="127">输入</text>
-    <text x="470" y="127">板端推理</text>
-    <text x="805" y="127">输出</text>
-  </g>
-  <g fill="none" stroke="#d5e6e9" stroke-width="1.5"><path d="M39 143h211m82 0h275m82 0h232"/><path d="M39 258h211m82 0h275m82 0h232" stroke-dasharray="5 5"/></g>
-
-  <!-- H-Bot: one fixed observation, one offline inference, one action sequence. -->
-  <use href="#arrow" transform="translate(271 201)" color="#3484cb"/>
-  <use href="#arrow" transform="translate(628 201)" color="#3484cb"/>
-  <text x="41" y="186" class="name">H-Bot</text>
-  <text x="41" y="224" class="label">单帧观测</text>
-  <g transform="translate(158 165)">
-    <rect width="89" height="61" rx="11" fill="#e3f1ff" stroke="#93bdec" stroke-width="2"/>
-    <path d="M10 22V11h12m45 0h12v11m0 18v11H67m-45 0H10V40" fill="none" stroke="#438cd4" stroke-width="2.5"/>
-    <path d="M18 28h23l11 10v6m-6-2v5m12-5v5" fill="none" stroke="#457fc1" stroke-width="4" stroke-linejoin="round"/>
-    <rect x="62" y="32" width="9" height="12" rx="2" fill="#f2ad42"/>
+  <rect x="21" y="20" width="6" height="40" rx="3" fill="#ffa12c"/>
+  <text x="39" y="55" class="hero">RDK S600</text>
+  <text x="280" y="54" class="subtitle">板端部署流程</text>
+  <g class="wide" fill="none" stroke="#517491" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M740 41h19m-5-5 5 5-5 5m64-5h19m-5-5 5 5-5 5"/>
+    <g stroke="none" font-size="20" font-weight="650" text-anchor="middle"><text x="709" y="47">输入</text><text x="789" y="47">推理</text><text x="870" y="47">输出</text></g>
   </g>
 
-  <g transform="translate(339 166)">
-    <path d="M15 -6v8m18-8v8m18-8v8m-36 55v8m18-8v8m18-8v8M-7 13h9m-9 16h9m-9 16h9m62-32h9m-9 16h9m-9 16h9" stroke="#36b4a7" stroke-width="3.6" stroke-linecap="round"/>
-    <rect width="65" height="58" rx="11" fill="url(#chip)"/>
-    <rect x="5" y="5" width="55" height="48" rx="8" fill="none" stroke="#9ceede" stroke-width="1.5"/>
-    <path d="M12 35h9l6-16 9 24 7-15h10" stroke="white" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+  <!-- Each lane is a separate deployment. The central objects represent workloads, not two physical boards. -->
+  <g filter="url(#shadow)" stroke="url(#edge)" stroke-width="1.8">
+    <rect x="16" y="77" width="928" height="167" rx="22" fill="url(#topGlass)"/>
+    <rect x="16" y="257" width="928" height="207" rx="22" fill="url(#lowGlass)"/>
   </g>
-  <text x="426" y="187" font-size="28" font-weight="750">LeRobot π0.5</text>
-  <text x="426" y="224" class="label">SDK 离线推理</text>
+  <g fill="none" stroke="white" stroke-width="2" opacity=".92"><path d="M40 81h879M40 261h879"/></g>
+  <path d="M18 111v42" stroke="#5685fb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 294v42" stroke="#06b99e" stroke-width="4" stroke-linecap="round"/>
 
-  <text x="693" y="186" class="label">动作序列</text>
-  <text x="693" y="237" font-size="32" font-weight="750" fill="#865313">50 步 × 8 维</text>
-  <g transform="translate(841 156) scale(.95 .84)">
-    <rect width="84" height="49" rx="6" fill="#fff0cf"/>
-    <rect width="84" height="49" rx="6" fill="url(#cells)"/>
-    <rect class="read" x="2" y="0" width="10" height="49" rx="4" fill="#e87f26" opacity=".83"/>
+  <!-- Signal pulses travel along the same curves as their pale, always-visible rails. -->
+  <g class="rail" stroke="#bbcdec"><use href="#top-in"/><use href="#top-out"/></g>
+  <g class="rail" stroke="#a7dace"><use href="#low-in"/><use href="#low-out"/></g>
+  <g fill="none" stroke-width="1.2" opacity=".8">
+    <path d="M204 179h44c16 0 18-12 35-12h25m250 13h37c12 0 18 12 31 12h15" stroke="#a0b9ec"/>
+    <path d="M205 364h34c16 0 18-13 33-13h17m304 14h23c15 0 17 11 30 11h9" stroke="#77cbbf"/>
+  </g>
+  <g stroke="#5085df"><use href="#tip" transform="translate(395 171)"/><use href="#tip" transform="translate(692 171)"/></g>
+  <g stroke="#139d89"><use href="#tip" transform="translate(358 356)"/><use href="#tip" transform="translate(692 356)"/></g>
+  <g stroke="#5385ff"><use href="#top-in" class="pulse"/><use href="#top-in" class="pulse head" stroke="#cbecff"/></g>
+  <g stroke="#8d6bef"><use href="#top-out" class="pulse after"/><use href="#top-out" class="pulse after head" stroke="#ffe3fa"/></g>
+  <g stroke="#00b79f"><use href="#low-in" class="pulse sensor"/><use href="#low-in" class="pulse sensor head" stroke="#cefff3"/></g>
+  <g stroke="#08b5ae"><use href="#low-out" class="pulse web-out"/><use href="#low-out" class="pulse web-out head" stroke="#d0fff0"/></g>
+  <g fill="none" stroke="#7bbdaf" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M358 356v-21q0-5 5-5h3m-8 26v45q0 5 5 5h3m-8-39h8"/>
+    <path d="M576 330h3q5 0 5 5v66q0 5-5 5h-3m0-39h8"/>
   </g>
 
-  <!-- Roboto Origin: camera and audio models share the board; FPS applies to segmentation. -->
-  <use href="#arrow" transform="translate(271 354)" color="#119a8e"/>
-  <use href="#arrow" transform="translate(628 354)" color="#119a8e"/>
-  <text x="145" y="298" class="name" text-anchor="middle">Roboto Origin</text>
-  <g transform="translate(68 317)">
-    <rect width="92" height="53" rx="14" fill="#538fdf"/>
-    <rect x="6" y="6" width="80" height="36" rx="10" fill="#e5f5ff"/>
-    <circle cx="27" cy="24" r="11" fill="#257aca"/><circle cx="27" cy="24" r="5" fill="#93e4ff"/>
-    <circle cx="68" cy="24" r="9" fill="#7cbcf0"/><circle cx="68" cy="24" r="3.5" fill="white"/>
-    <path d="M46 54v8m-16 1h32" stroke="#538fdf" stroke-width="4.8" stroke-linecap="round"/>
-    <rect x="123" y="2" width="19" height="37" rx="9.5" fill="#ffbc55"/>
-    <path d="M117 26v6a16 16 0 0 0 32 0v-6m-16 23v12m-10 1h20" fill="none" stroke="#d48c21" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- H-Bot: read one fixed frame, run the policy, write a 50-column by 8-row action array. -->
+  <g text-anchor="middle" class="node"><text x="125" y="115" class="policy">H-Bot</text><text x="473" y="115">LeRobot π0.5</text><text x="806" y="115">动作序列</text></g>
+  <g filter="url(#shadow)">
+    <rect x="67" y="132" width="132" height="72" rx="11" fill="#b4cffa" transform="rotate(4 133 168)"/>
+    <rect x="60" y="135" width="132" height="70" rx="11" fill="white" stroke="#91b8ec" stroke-width="1.8"/>
   </g>
-  <text x="145" y="424" class="label" text-anchor="middle">相机 · 麦克风</text>
+  <g clip-path="url(#observation)">
+    <rect x="64" y="139" width="124" height="61" fill="#d9ebff"/>
+    <path d="M61 183l44-10 86 11v20H61Z" fill="#b2d6f3"/><path d="m73 197 69-16m-38 19 57-14" stroke="#e5f4ff"/>
+    <path d="M87 181v-12l14-17 18 3 11 13" stroke="#4e74ab" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g fill="#fff" stroke="#648fbd" stroke-width="2"><circle cx="101" cy="152" r="4"/><circle cx="119" cy="155" r="3.5"/></g>
+    <path d="m125 169 2 5m7-8 3 5" stroke="#315682" stroke-width="3" stroke-linecap="round"/>
+    <path d="m145 172 10-4 11 4-10 5Z" fill="#ffd38b"/><path d="m145 172 11 5v12l-11-5Z" fill="#ffad49"/><path d="m156 177 10-5v12l-10 5Z" fill="#dd802a"/>
+    <g class="acquire"><rect x="64" y="138" width="124" height="16" fill="url(#fan)"/><path d="M64 154h124" stroke="#398cff" stroke-width="2.6"/></g>
+    <path d="M70 151v-7h10m91 0h10v7m0 35v8h-10m-91 0H70v-8" fill="none" stroke="#fff" stroke-width="2.3"/>
+  </g>
+  <text x="125" y="231" text-anchor="middle" class="caption">单帧观测</text>
 
-  <g stroke-width="1.5">
-    <rect class="model" x="333" y="275" width="273" height="43" rx="12" fill="#cce5ff" stroke="#8cbbea"/>
-    <rect class="model second" x="333" y="332" width="273" height="43" rx="12" fill="#c5f1e3" stroke="#79ceb9"/>
-    <rect class="model third" x="333" y="389" width="273" height="43" rx="12" fill="#ffe9c2" stroke="#e8bd7b"/>
+  <g transform="translate(473 166) scale(1.15)">
+    <ellipse cy="31" rx="67" ry="8" fill="#7f91c8" opacity=".19"/>
+    <path d="M-67 8 8-16 67 0v10L-8 33l-59-15Z" fill="url(#substrate)" stroke="#6584bf" stroke-width="1.2"/>
+    <path d="M-67 8 8-16 67 0-8 24Z" fill="#cee0fa" stroke="#fff" stroke-width="1.4"/>
+    <g stroke="#7193ba" stroke-width="3" stroke-linecap="round">
+      <path d="m-55 20-6 3m16 0-6 3m16 0-6 3m16 0-6 3m16 0-6 3m52-13 6 2m4-5 6 2m4-5 6 2"/>
+    </g>
+    <path d="m-54 0 61-19 49 12v9L-7 21l-47-12Z" fill="#617ad5"/>
+    <path d="m-54 0 61-19 49 12L-7 13Z" fill="url(#silicon)" stroke="#c4dfff" stroke-width="1.4"/>
+    <g class="well"><path d="M-53 -15 8-34 55-21V-4L-7 15-53 2Z" fill="url(#lightwell)"/><path d="M-43-9V1m14-15v19m17-23v22m18-28v23m18-29v22" fill="none" stroke="#e7fffe" stroke-width="1.4" opacity=".8"/></g>
+    <g class="lid">
+      <path d="m-59-9 66-20L61-15v7L-7 13-59-1Z" fill="#8299ec" fill-opacity=".82"/>
+      <path d="m-59-9 66-20L61-15-7 6Z" fill="url(#cap)" stroke="#fff" stroke-width="1.8"/>
+      <g transform="matrix(.96,-.29,.91,.24,-17,-10)" fill="none" stroke="#fff" stroke-linecap="round">
+        <rect width="29" height="22" rx="4" stroke-width="2.7"/><path d="M6 13h4l2-6 4 10 3-6h4" stroke-width="2.4"/>
+      </g>
+    </g>
   </g>
-  <g class="label"><text x="347" y="305">YOLO</text><text x="347" y="362">Qwen3-VL</text><text x="347" y="419">Whisper</text></g>
-  <g class="caption" text-anchor="end"><text x="592" y="305">实例分割</text><text x="592" y="362">图片问答</text><text x="592" y="419">语音转写</text></g>
+  <text x="473" y="231" text-anchor="middle" class="caption">SDK 离线推理</text>
 
-  <rect x="696" y="275" width="218" height="86" rx="11" fill="#fff" stroke="#aacbe1" stroke-width="2"/>
-  <g clip-path="url(#web)">
-    <rect x="700" y="286" width="206" height="65" fill="url(#screen)"/>
-    <path d="M702 347l28-30 20 19 22-27 30 38Z" fill="#96cfc9"/>
-    <circle cx="719" cy="301" r="7" fill="#ffcb61"/>
-    <rect x="746" y="307" width="31" height="34" rx="4" fill="#1cb39d" fill-opacity=".28" stroke="#199d8c" stroke-dasharray="3 2"/>
-    <rect class="scan" x="701" y="286" width="103" height="7" fill="#0ab4a2" opacity=".55"/>
-    <path d="M820 303h72m-72 9h55" stroke="#6ba9a7" stroke-width="3" stroke-linecap="round"/>
-    <path d="M822 329v7m7-12v17m7-14v11m7-16v21m7-14v7m7-12v16m7-12v9m7-16v21m7-13v6" stroke="#e6a03b" stroke-width="3" stroke-linecap="round"/>
+  <rect x="698" y="134" width="216" height="70" rx="11" fill="#fff" stroke="#daccea" stroke-width="1.8" filter="url(#shadow)"/>
+  <g transform="translate(706 141)">
+    <g clip-path="url(#matrix)">
+      <g mask="url(#cellMask)">
+        <rect width="200" height="56" fill="#e3e5fa"/><rect width="200" height="56" fill="url(#heat)" opacity=".55"/>
+        <g class="field"><rect width="200" height="56" fill="url(#heat)"/>
+          <path d="M-8 41c30-3 47-37 72-28s33 34 59 19 39-38 84-24m-215 43c30-3 47-37 72-28s33 34 59 19 39-38 84-24" fill="none" stroke="#fff6dc" stroke-opacity=".55" stroke-width="5"/>
+        </g>
+      </g>
+      <rect class="write-head" width="3.3" height="56" fill="#ff952c"/>
+    </g>
   </g>
-  <text x="805" y="397" text-anchor="middle" class="label">相机分割约 19.2 FPS</text>
-  <text x="805" y="429" text-anchor="middle" class="caption">实测 120 秒</text>
+  <text x="806" y="232" class="metric wide policy" text-anchor="middle">50 步 × 8 维</text>
+  <text x="806" y="232" class="metric compact policy" text-anchor="middle">50 × 8</text>
+
+  <!-- Roboto Origin: sensor capture, board models, and the Web results. -->
+  <g text-anchor="middle" class="node"><text x="125" y="295" class="perception">Roboto Origin</text><text x="473" y="295">S600 BPU</text><text x="806" y="295">Web 展示</text></g>
+  <g transform="translate(45 324)">
+    <ellipse cx="77" cy="73" rx="73" ry="5" fill="#8ebdad" opacity=".17"/>
+    <path d="M40 54v11l-13 5h56l-17-5V53Z" fill="#90b5c6" stroke="#739eb0" stroke-width="1.3"/>
+    <rect x="2" y="8" width="103" height="47" rx="16" fill="#60a6b9" stroke="#65a4ba" stroke-width="1.5"/>
+    <rect width="106" height="50" rx="16" fill="url(#metal)" stroke="#88b6c9" stroke-width="1.7"/>
+    <rect x="6" y="5" width="94" height="39" rx="13" fill="#d9edf2" stroke="white" stroke-width="1.5"/>
+    <g transform="translate(33 25)">
+      <circle r="18" fill="#4b819a"/><circle r="14.5" fill="url(#lens)" stroke="#bdebe9" stroke-width="1.4"/><circle r="6.5" fill="#244969"/>
+      <circle class="focus" r="11.4" fill="none" stroke="#88ffee" stroke-width="1.4" stroke-dasharray="12 5"/><circle cx="-4" cy="-5" r="3" fill="#edffff"/>
+    </g>
+    <circle cx="79" cy="25" r="10" fill="#88b8c9"/><circle cx="79" cy="25" r="6.5" fill="#40799a"/><circle cx="77" cy="23" r="2" fill="white"/>
+    <g transform="translate(126 1)">
+      <rect x="0" y="0" width="22" height="40" rx="11" fill="#ffd184" stroke="#d69735" stroke-width="1.6"/>
+      <path d="M5 10h12m-12 5h12m-12 5h12" fill="none" stroke="#c98c37" stroke-width="1.8"/>
+      <path d="M-5 25v6a16 16 0 0 0 32 0v-6M11 47v15m-12 1h24" fill="none" stroke="#c18c40" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="125" y="440" text-anchor="middle" class="caption">相机 · 麦克风</text>
+
+  <g transform="translate(366 310)" filter="url(#shadow)">
+    <path d="m0 8 9-8h201v24l-8 7H0Z" fill="#a4bbf1"/><path d="M0 8h202l8-8H9Z" fill="#e6edff"/>
+    <rect y="8" width="202" height="24" rx="4" fill="#d5e2ff"/>
+    <path d="m0 45 9-8h201v24l-8 7H0Z" fill="#72cbbc"/><path d="M0 45h202l8-8H9Z" fill="#e2fff4"/>
+    <rect y="45" width="202" height="24" rx="4" fill="#bdf3dd"/>
+    <path d="m0 82 9-8h201v24l-8 7H0Z" fill="#eeb979"/><path d="M0 82h202l8-8H9Z" fill="#fff3dc"/>
+    <rect y="82" width="202" height="24" rx="4" fill="#ffe4b3"/>
+    <g>
+      <rect class="active-model" y="8" width="202" height="24" rx="4" fill="#75a2ff" style="animation-delay:-1.4s"/>
+      <rect class="active-model" y="45" width="202" height="24" rx="4" fill="#59d8b3"/>
+      <rect class="active-model" y="82" width="202" height="24" rx="4" fill="#ffb657" style="animation-delay:1.4s"/>
+    </g>
+    <g font-size="18" font-weight="700"><text x="12" y="27">YOLO</text><text x="12" y="64">Qwen3-VL</text><text x="12" y="101">Whisper</text></g>
+    <g font-size="17" font-weight="630" text-anchor="end"><text x="190" y="27">实例分割</text><text x="190" y="64">图片问答</text><text x="190" y="101">语音转写</text></g>
+  </g>
+
+  <g filter="url(#shadow)"><rect x="698" y="307" width="216" height="90" rx="12" fill="white" stroke="#abd4d1" stroke-width="1.8"/></g>
+  <g clip-path="url(#scene)">
+    <rect x="704" y="318" width="121" height="70" fill="url(#view)"/>
+    <path d="M698 373q64-24 138-2v25H698Z" fill="#aad4c6"/>
+    <ellipse cx="746" cy="372" rx="28" ry="4" fill="#79aa9e" opacity=".54"/>
+    <use href="#cup" fill="#eab573" stroke="#b98e5b" stroke-width="2.4"/>
+    <use href="#cup" class="mask-fill" fill="#3edbb2" stroke="#058d83" stroke-width="2"/>
+    <path d="M718 345v-12h12m37 0h12v12m0 18v12h-12m-37 0h-12v-12" fill="none" stroke="#147f83" stroke-width="1.6"/>
+    <g class="beam"><rect x="704" y="318" width="31" height="70" fill="url(#laser)"/><path d="M735 318v70" stroke="#f4fff4" stroke-width="2.5"/></g>
+  </g>
+  <g transform="translate(835 319)">
+    <path d="M0 5q0-5 6-5h57q6 0 6 6v15q0 6-6 6H13l-7 6 1-6H6q-6 0-6-6Z" fill="#e3f1ff"/>
+    <g stroke="#578ad4" stroke-width="3.2" stroke-linecap="round"><path d="M9 9h49" pathLength="1" class="reply"/><path d="M9 17h34" pathLength="1" class="reply" style="animation-delay:.26s"/></g>
+    <g fill="#f8a63b">
+      <rect class="wave" x="2" y="48" width="5" height="12" rx="2.5"/>
+      <rect class="wave" x="11" y="41" width="5" height="26" rx="2.5" style="animation-delay:-.32s"/>
+      <rect class="wave" x="20" y="46" width="5" height="16" rx="2.5" style="animation-delay:-.86s"/>
+      <rect class="wave" x="29" y="36" width="5" height="36" rx="2.5" style="animation-delay:-.54s"/>
+      <rect class="wave" x="38" y="42" width="5" height="24" rx="2.5" style="animation-delay:-.12s"/>
+      <rect class="wave" x="47" y="46" width="5" height="16" rx="2.5" style="animation-delay:-.67s"/>
+      <rect class="wave" x="56" y="42" width="5" height="24" rx="2.5" style="animation-delay:-.88s"/>
+      <rect class="wave" x="65" y="49" width="5" height="10" rx="2.5" style="animation-delay:-.28s"/>
+    </g>
+  </g>
+  <text x="806" y="430" text-anchor="middle" class="metric perception">≈ 19.2 FPS</text>
+  <text x="806" y="453" text-anchor="middle" font-size="18" font-weight="600" fill="#446575">相机分割 · 120 秒实测</text>
 </svg>
