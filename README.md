@@ -95,11 +95,11 @@
 <details>
 <summary>项目职责与成果</summary>
 
-- **[存储芯片 ATE/PAT 平台](https://github.com/CanNyCat17/memory-ate-pat-platform)**  
+- **[存储芯片 ATE/PAT 生成与验证平台](https://github.com/CanNyCat17/memory-ate-pat-platform)**<br>
   担任软件与 PAT 算法负责人，开发 I²C/SPI 测试向量算法与 Electron 流式生成平台。23LC1024 全容量回归生成 **563 万余行测试向量**。
 
-- **[双 RDK X5 材料 AI 与具身实验助理](https://github.com/CanNyCat17/dual-rdk-x5-materials-ai-robot-lab)**  
-  负责 XRD/PL 材料分析与机器人软件。针对内存约束采用 CPU/BPU 分层与按需换模，完成 INT8 真板推理及 ROS 2 多机双臂联调。
+- **[双 RDK X5 材料 AI 与具身实验助理机器人](https://github.com/CanNyCat17/dual-rdk-x5-materials-ai-robot-lab)**<br>
+  担任端侧 AI 与机器人软件负责人，开发 XRD/PL 材料分析链。针对内存约束采用 CPU/BPU 分层与按需换模，完成 INT8 真板推理及 ROS 2 多机双臂联调。
 
 - **[Lab-Sentinel｜烧结安全哨兵](https://github.com/CanNyCat17/Lab-Sentinel-CIMC2026)**  
   负责 GD32H759 上的 FreeRTOS/LVGL 软件开发与 MCU 端推理优化。
@@ -126,11 +126,11 @@
 </td>
 <td width="30%" valign="top">
 
+<p><strong>2026 重庆市级大学生创新训练项目</strong>｜第一负责人</p>
 <p><strong>SCI/SCIE Publications (2) · Co-author</strong><br>
 <a href="https://doi.org/10.1016/j.ceramint.2025.10.342">Ceramics International</a>&nbsp;<strong>Q1</strong><br>
 <a href="https://doi.org/10.1016/j.jlumin.2025.121192">Journal of Luminescence</a>&nbsp;<strong>Q2</strong><br>
 <sub>JCR 2024</sub></p>
-<p><strong>2026 重庆市级大学生创新训练项目</strong>｜第一负责人</p>
 
 <details>
 <summary>论文题名与科研职责</summary>
