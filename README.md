@@ -74,13 +74,13 @@
 <thead><tr><th width="568" align="left">赛事</th><th width="205" align="left">奖项</th><th width="73">角&#8288;色</th></tr></thead>
 <tbody>
 <tr><td><a href="https://github.com/CanNyCat17/memory-ate-pat-platform">2026 全国大学生集成电路创新创业大赛</a></td><td>🥇 <strong>全国一等奖</strong></td><td align="center">成&#8288;员</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/dual-rdk-x5-materials-ai-robot-lab">2026 全国大学生嵌入式芯片与系统设计竞赛</a></td><td>🥈 <strong>全国二等奖</strong></td><td align="center">队&#8288;长</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/Lab-Sentinel-CIMC2026">2026 CIMC“西门子杯”中国智能制造挑战赛</a></td><td>🥈 <strong>全国二等奖</strong></td><td align="center">队&#8288;长</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/intelligent-vision-logistics-crane-2026">2026 中国大学生机械工程创新创意大赛物流技术创意赛</a></td><td>🥉 <strong>全国三等奖</strong></td><td align="center">队&#8288;长</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/RootScope-AdventureX2026">2026 AdventureX 黑客松</a></td><td>🥈 <strong>地瓜机器人赛道二等奖</strong></td><td align="center">队&#8288;长</td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/dual-rdk-x5-materials-ai-robot-lab">2026 全国大学生嵌入式芯片与系统设计竞赛</a></td><td>🥈 <strong>全国二等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/Lab-Sentinel-CIMC2026">2026 CIMC“西门子杯”中国智能制造挑战赛</a></td><td>🥈 <strong>全国二等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/intelligent-vision-logistics-crane-2026">2026 中国大学生机械工程创新创意大赛物流技术创意赛</a></td><td>🥉 <strong>全国三等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/RootScope-AdventureX2026">2026 AdventureX 黑客松</a></td><td>🥈 <strong>地瓜机器人赛道二等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 <tr><td><a href="https://github.com/CanNyCat17/bionic-butterfly-stm32">2026 全国大学生机械创新设计大赛</a></td><td>🥈 <strong>重庆赛区二等奖</strong></td><td align="center">成&#8288;员</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics">2026 Mathematical Contest in Modeling</a></td><td>🏅 <strong>Meritorious Winner</strong></td><td align="center">队&#8288;长</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/sasando-digital-resonator">2025 University Physics Competition</a></td><td>🥇 <strong>Gold Medal</strong></td><td align="center">队&#8288;长</td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics">2026 Mathematical Contest in Modeling</a></td><td>🥇 <strong>Meritorious Winner</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/sasando-digital-resonator">2025 University Physics Competition</a></td><td>🥇 <strong>Gold Medal</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 </tbody>
 </table>
 
@@ -106,10 +106,10 @@
   开源 STM32G031 + DRV8837 四电机 PWM 驱动、镜像极性修正与协同动作代码。当前代码用于电机调试，扑翅与飞行仍待验证。
 
 - **[月球殖民地运输规划](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics)**<br>
-  担任队长，围绕 B 题比较太空电梯与火箭运输方案，开展多目标优化和蒙特卡洛可靠性分析。[完整论文](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/blob/main/paper/2600039.pdf) · [MATLAB 源码](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/tree/main/matlab)
+  担任**队长**，围绕 B 题比较太空电梯与火箭运输方案，开展多目标优化和蒙特卡洛可靠性分析。[完整论文](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/blob/main/paper/2600039.pdf) · [MATLAB 源码](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/tree/main/matlab)
 
 - **[Sasando 数字谐振器](https://github.com/CanNyCat17/sasando-digital-resonator)**<br>
-  Team 112 队长 · Problem A。[官方金奖论文](https://www.uphysicsc.com/2025-GM-A-112.pdf) · [项目源码](https://github.com/CanNyCat17/sasando-digital-resonator)
+  Team 112 **队长** · Problem A。[官方金奖论文](https://www.uphysicsc.com/2025-GM-A-112.pdf) · [项目源码](https://github.com/CanNyCat17/sasando-digital-resonator)
 
 <sub>目录依据：嵌入式芯片与系统设计竞赛、“西门子杯”、集创赛、中国大学生机械工程创新创意大赛及机械创新设计大赛均列入《<a href="https://statics.scnu.edu.cn/pics/xsb/2025/0103/1735893141731811.pdf">2024 全国普通高校大学生竞赛分析报告</a>》竞赛目录；物流技术创意赛为机械工程创新创意大赛的<a href="https://www.cmes.org/notice/010c5f85554e440e99d702008b58a26f.html">专项赛</a>。项目标题可点击查看源码与成果。</sub>
 
