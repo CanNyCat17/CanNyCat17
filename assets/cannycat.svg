@@ -1,15 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1320" height="300" viewBox="0 0 1320 300" role="img" aria-labelledby="name description">
 <title id="name">CanNyCat · Robotics · Edge AI · Embedded Linux</title>
-<desc id="description">一只白色机械猫探出头，眨眼看向悬浮的芯片和黄色机器鸭。蓝绿光点沿电路流动。</desc>
+<desc id="description">粉色机械猫戴着花朵遮阳帽，歪着头眨眼，抬起爪子看向芯片和小黄鸭。</desc>
 <defs>
   <linearGradient id="sky" x1="0" y1=".2" x2="1" y2=".9"><stop stop-color="#dcf3ff"/><stop offset=".32" stop-color="#f7fcff"/><stop offset=".56" stop-color="#e0fcf8"/><stop offset=".77" stop-color="#baf2f5"/><stop offset="1" stop-color="#e4dcff"/></linearGradient>
   <linearGradient id="stream"><stop stop-color="#72d4ff"/><stop offset=".45" stop-color="#00c4c1"/><stop offset=".71" stop-color="#5093ff"/><stop offset="1" stop-color="#9a74ff"/></linearGradient>
   <linearGradient id="shell" x1=".25" y1=".05" x2=".65" y2="1"><stop stop-color="white"/><stop offset=".43" stop-color="#f6fcff"/><stop offset=".74" stop-color="#d4e9ff"/><stop offset=".9" stop-color="#a1c5ef"/><stop offset="1" stop-color="#78a1de"/></linearGradient>
   <linearGradient id="violet" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="#5edbff"/><stop offset=".45" stop-color="#3888ff"/><stop offset="1" stop-color="#5552ce"/></linearGradient>
   <linearGradient id="orange" x1=".1" y1="0" x2=".45" y2="1"><stop stop-color="#fff5a2"/><stop offset=".4" stop-color="#ffcd44"/><stop offset="1" stop-color="#ff802e"/></linearGradient>
-  <linearGradient id="edge" x1=".1" y1=".05" x2=".15" y2="1"><stop stop-color="#8fa9d3"/><stop offset=".28" stop-color="#244373"/><stop offset=".65" stop-color="#405b96"/><stop offset="1" stop-color="#f4ffff"/></linearGradient>
-  <linearGradient id="screen" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#263c78"/><stop offset=".48" stop-color="#09244b"/><stop offset=".85" stop-color="#0f3759"/><stop offset="1" stop-color="#235583"/></linearGradient>
-  <linearGradient id="light" x2=".25" y2="1"><stop stop-color="#f1ffff"/><stop offset=".65" stop-color="#56fff5"/><stop offset="1" stop-color="#18dfff"/></linearGradient>
+  <radialGradient id="rose" cx=".44" cy=".19" r=".84">
+    <stop stop-color="#fff4eb"/><stop offset=".37" stop-color="#ffc7bd"/><stop offset=".73" stop-color="#ffa5a7"/><stop offset=".94" stop-color="#ed819f"/><stop offset="1" stop-color="#c4789d"/>
+  </radialGradient>
+  <radialGradient id="vanilla" cx=".5" cy=".49" r=".62">
+    <stop stop-color="#fffef4"/><stop offset=".75" stop-color="#fff4e3"/><stop offset="1" stop-color="#ffc8b8"/>
+  </radialGradient>
+  <linearGradient id="inner" x1=".25" y1="0" x2=".7" y2="1">
+    <stop stop-color="#d25681"/><stop offset=".44" stop-color="#ff95a7"/><stop offset="1" stop-color="#ffd4af"/>
+  </linearGradient>
+  <linearGradient id="visor" x1=".12" y1="0" x2=".82" y2="1">
+    <stop stop-color="#fff2d9"/><stop offset=".5" stop-color="#ffceb8"/><stop offset="1" stop-color="#fa90a4"/>
+  </linearGradient>
+  <radialGradient id="bonnet" cx=".33" cy=".15" r=".82">
+    <stop stop-color="#fffef4"/><stop offset=".33" stop-color="#ffe8d7"/><stop offset=".8" stop-color="#ffbdad"/><stop offset="1" stop-color="#ef839a"/>
+  </radialGradient>
+  <linearGradient id="brim" x1=".2" y1=".2" x2=".28" y2="1">
+    <stop stop-color="#ffe4cc"/><stop offset=".38" stop-color="#fff9e1"/><stop offset=".72" stop-color="#ffdfbb"/><stop offset="1" stop-color="#ffb39d"/>
+  </linearGradient>
+  <linearGradient id="ribbon" x1="0" y1="0" x2=".76" y2="1">
+    <stop stop-color="#ffabc1"/><stop offset=".6" stop-color="#ff7694"/><stop offset="1" stop-color="#dc4679"/>
+  </linearGradient>
+  <linearGradient id="iris" x1=".45" y1=".1" x2=".5" y2="1">
+    <stop stop-color="#111d4a"/><stop offset=".38" stop-color="#123869"/><stop offset=".76" stop-color="#1377b9"/><stop offset="1" stop-color="#51e8f1"/>
+  </linearGradient>
+  <radialGradient id="blush"><stop stop-color="#ff7d93" stop-opacity=".94"/><stop offset="1" stop-color="#ff90a5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="muzzle" x1=".3" y1="0" x2=".5" y2="1">
+    <stop stop-color="#fff"/><stop offset=".65" stop-color="#fff5e8"/><stop offset="1" stop-color="#ffd0bb"/>
+  </linearGradient>
+  <linearGradient id="nose" x2=".2" y2="1">
+    <stop stop-color="#ffae93"/><stop offset=".47" stop-color="#eb8178"/><stop offset="1" stop-color="#b84c61"/>
+  </linearGradient>
+  <g id="ear">
+    <path d="M-125-20C-143-43-144-99-130-126Q-125-138-109-129Q-69-112-45-66Z" fill="url(#rose)" stroke="#fff7ed" stroke-width="4"/>
+    <path d="M-123-51Q-137-89-121-116Q-115-123-105-112Q-81-92-67-66Z" fill="url(#inner)" stroke="#e78390" stroke-width="2.5"/>
+    <path d="M-117-64Q-124-83-116-104L-107-91L-104-100L-97-85L-92-90L-83-71Z" fill="#ffebce"/>
+    <path d="M-136-81Q-136-113-124-126" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g id="pad">
+    <rect x="-152" y="-29" width="44" height="81" rx="20" fill="url(#violet)" stroke="#657aca" stroke-width="3"/>
+    <rect x="-162" y="-18" width="27" height="60" rx="13" fill="url(#shell)" stroke="#fafcff" stroke-width="2.5"/>
+    <rect x="-158" y="-6" width="10" height="35" rx="5" fill="#235aa8"/>
+    <rect x="-156" y="-3" width="6" height="27" rx="3" fill="#34fff1"/>
+    <path d="M-142-14V33" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="gem">
+    <ellipse rx="25" ry="29" cy="1" fill="#fff" opacity=".9"/>
+    <ellipse rx="23.5" ry="27" fill="url(#iris)" stroke="#253660" stroke-width="2.5"/>
+    <ellipse cy="-3" rx="17.8" ry="20.5" fill="#0a1d43"/>
+    <path d="M-20 6Q-17 22 0 24T20 6Q10 16 0 16T-20 6" fill="#39cdff" opacity=".52"/>
+    <ellipse cx="-5" cy="-13" rx="15" ry="9" fill="url(#gleam)" transform="rotate(-13 -5 -13)"/>
+    <circle cx="-8.5" cy="-11" r="7.3" fill="white"/>
+    <circle cx="10.5" cy="8.5" r="3.5" fill="#d5ffff"/>
+    <circle cx="-11" cy="14" r="2.1" fill="#94fbff"/>
+    <path d="M9-20Q10-14 15-13Q10-12 9-6Q8-12 3-13Q8-14 9-20" fill="white"/>
+  </g>
+  <g id="eyeliner" stroke="#3d355c" fill="none" stroke-linecap="round">
+    <path d="M-83 12C-83-17-47-25-36 2" stroke-width="4.6"/>
+    <path d="M-77-4Q-88-5-90-17M-71-10Q-79-13-79-23" stroke-width="3.7"/>
+  </g>
+  <g id="petal">
+    <path d="M0-3C-22-13-11-36 3-29C16-24 13-12 0-3" fill="url(#ribbon)" stroke="#fff5db" stroke-width="2.5"/>
+    <path d="M0-8L-1-18" stroke="#ffe0ce" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="flower">
+    <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/>
+    <circle r="12" fill="url(#orange)" stroke="#fff9dc" stroke-width="3"/>
+    <circle cx="-3" cy="-4" r="3.3" fill="white"/>
+  </g>
   <linearGradient id="mark" x1="0" x2="1" y1="0" y2=".38"><stop stop-color="#0b2856"/><stop offset=".57" stop-color="#133873"/><stop offset="1" stop-color="#1764dc"/></linearGradient>
   <linearGradient id="gleam" x1=".1" y1="0" x2=".5" y2="1"><stop stop-color="white" stop-opacity=".42"/><stop offset="1" stop-color="#c6eeff" stop-opacity="0"/></linearGradient>
   <pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#509be0" fill-opacity=".24"/></pattern>
@@ -17,18 +82,7 @@
   <filter id="bloom" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
   <clipPath id="frame"><rect width="1320" height="300" rx="32"/></clipPath>
   <path id="star" d="M0-18Q2-2 17 0Q2 2 0 18Q-2 2-17 0Q-2-2 0-18"/>
-  <g id="ear">
-    <path d="M-136-28Q-155-147-124-133Q-85-119-46-83L-73-36Z" fill="url(#shell)" stroke="#83abe6" stroke-width="3"/>
-    <path d="M-130-50Q-141-134-118-117L-64-77Z" fill="url(#violet)"/>
-    <path d="M-123-66Q-133-123-113-106L-77-80Z" fill="url(#orange)" stroke="#fff2bd" stroke-width="2"/>
-    <path d="M-141-77Q-147-141-124-130L-101-119" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-  </g>
-  <g id="pad">
-    <rect x="-157" y="-20" width="32" height="76" rx="16" fill="url(#violet)" stroke="#5275c3" stroke-width="2"/>
-    <rect x="-164" y="-10" width="20" height="54" rx="10" fill="url(#shell)"/>
-    <rect x="-161" y="2" width="7" height="28" rx="3.5" fill="#08c7d0"/>
-    <path d="M-149-9V44" stroke="#77edff" stroke-width="2.5" stroke-linecap="round"/>
-  </g>
+
   <g id="paw">
     <path d="M-48 5C-51-47 49-47 48 5Q47 37 0 35Q-47 35-48 5" fill="url(#shell)" stroke="#8bb6e9" stroke-width="3"/>
     <path d="M-42 0C-35-34 33-34 41-2" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
@@ -38,7 +92,8 @@
 </defs>
 <style>
   .head{animation:tilt 6.8s ease-in-out infinite}
-  .eyes{transform-origin:0 13px;animation:blink 5.6s linear infinite}
+  .eyes{transform-origin:0 13px;animation:blink 6.8s linear infinite}
+  .closed{opacity:0;animation:smile 6.8s linear infinite}
   .look{animation:gaze 6.8s ease-in-out infinite}
   .chip{animation:hover 3.7s ease-in-out infinite}
   .duck{animation:hover 4.5s -2s ease-in-out infinite}
@@ -47,9 +102,10 @@
   .light{stroke-dasharray:12 200;animation:flow 2.7s linear infinite}
   .reverse{animation-direction:reverse;animation-duration:3.2s}
   .touch{animation:tap 6.8s ease-in-out infinite}
-  @keyframes tilt{0%,100%{transform:translateY(3px) rotate(-5deg)}25%,38%{transform:translateY(-5px) rotate(-9deg)}63%,77%{transform:translateY(-1px) rotate(5deg)}}
-  @keyframes gaze{0%,100%{transform:translate(0,0)}20%,38%{transform:translate(-13px,-4px)}58%,80%{transform:translate(12px,1px)}}
-  @keyframes blink{0%,24%,28%,69%,73%,78%,82%,100%{transform:scaleY(1)}26%,71%,80%{transform:scaleY(.08)}}
+  @keyframes tilt{0%,100%{transform:translateY(3px) rotate(-5deg)}25%,38%{transform:translate(-6px,-1px) rotate(-11deg)}63%,77%{transform:translate(5px,0) rotate(9deg)}}
+  @keyframes gaze{0%,100%{transform:translate(0,0)}20%,38%{transform:translate(-7px,-2px)}58%,80%{transform:translate(7px,1px)}}
+  @keyframes blink{0%,23%,28%,65%,74%,100%{transform:scaleY(1);opacity:1}25%,26%,67%,72%{transform:scaleY(.04);opacity:0}}
+  @keyframes smile{0%,24%,27%,66%,73%,100%{opacity:0}25%,26%,67%,72%{opacity:1}}
   @keyframes hover{0%,100%{transform:translateY(9px) rotate(-6deg)}50%{transform:translateY(-11px) rotate(6deg)}}
   @keyframes shine{0%,100%{opacity:.5;transform:scale(.65)}50%{opacity:1;transform:scale(1.22)}}
   @keyframes flow{to{stroke-dashoffset:-424}}
@@ -102,35 +158,61 @@
       <circle cx="12" cy="-13" r="8" fill="#fff" stroke="#ffa42c" stroke-width="3"/>
     </g>
   </g>
-  <g transform="translate(990 151)">
+  <g transform="translate(990 154)">
     <path d="M-105 161Q-114 62-56 48H52Q113 75 109 166" fill="url(#shell)" stroke="#93b7df" stroke-width="3"/>
-    <path d="M-91 67Q-1 132 90 67" fill="none" stroke="#3181f5" stroke-width="19"/>
-    <circle cy="106" r="18" fill="url(#orange)" stroke="#fff" stroke-width="4"/>
-    <g transform="scale(.92)"><g class="head">
-      <g filter="url(#shadow)">
+    <path d="M-93 71Q-1 134 93 71" fill="none" stroke="#268ddf" stroke-width="19"/>
+    <path d="M-54 91Q0 116 54 91" stroke="#41e6e2" stroke-width="6" fill="none"/>
+    <g transform="translate(0 110)" stroke="#fff6e1" stroke-width="2.5">
+      <path d="M0 0C-68-47-67 43 0 5C64 43 67-47 0 0" fill="url(#ribbon)"/>
+      <circle cy="2" r="13" fill="url(#orange)"/>
+      <circle cy="1" r="5" fill="#fff5c9"/>
+    </g>
+    <g transform="scale(.91)">
+      <g class="head" filter="url(#shadow)">
         <use xlink:href="#ear"/><use xlink:href="#ear" transform="scale(-1 1)"/>
         <use xlink:href="#pad"/><use xlink:href="#pad" transform="scale(-1 1)"/>
-        <path d="M-145 0Q-139-86-42-90Q0-94 48-89Q145-81 145 8Q145 96 8 96Q-144 101-145 0" stroke="#85ade0" stroke-width="3" fill="url(#shell)"/>
-        <path d="M-132-36Q-104-91 3-85Q99-87 123-47" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
-        <path d="M-121 8Q-120-53-47-57Q0-63 51-56Q120-50 121 12Q121 74 0 74Q-121 76-121 8Z" fill="url(#edge)" stroke="white" stroke-width="3"/>
-        <path d="M-114 10Q-113-44-47-50Q0-55 49-49Q112-45 114 11C118 81-116 90-114 10" fill="url(#screen)"/>
-        <path d="M-109 9Q-109-48-28-47Q38-52 73-39Q-19-28-79 21Q-104 31-109 9" fill="url(#gleam)"/>
-        <path d="M-64-71L-54-59M64-71L54-59" stroke="#abc8eb" stroke-width="2.5"/>
-        <rect x="-19" y="-79" width="38" height="12" rx="6" fill="#5a79a9"/>
-        <rect x="-13" y="-76" width="26" height="6" rx="3" fill="#5affef"/>
-        <g class="look">
-          <g class="eyes">
-            <g fill="#00efff" opacity=".74" filter="url(#bloom)"><rect x="-65" y="-23" width="24" height="54" rx="12"/><rect x="41" y="-23" width="24" height="54" rx="12"/></g>
-            <g fill="url(#light)"><rect x="-64" y="-22" width="22" height="51" rx="11"/><rect x="42" y="-22" width="22" height="51" rx="11"/></g>
-          </g>
-          <path d="M-16 22Q-10 34 0 22Q10 34 16 22" fill="none" stroke="#80fff4" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M-6 13Q0 9 6 13L0 19Z" fill="#ffb195"/>
-          <path d="M-84 24l-4 7m13-7-4 7m158-7-4 7m13-7-4 7" stroke="#ff9f95" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M-136 5C-133-63-82-90 0-92Q130-91 136-1L144 9L136 13L146 22C134 69 66 100 0 100C-76 100-137 60-146 23L-136 14L-145 9Z" fill="url(#rose)" stroke="#fff8ef" stroke-width="3.5"/>
+        <path d="M-112 18C-116-60-44-71-12-11Q0 11 12-11C46-71 115-60 112 18C107 60 40 91 0 91C-45 91-109 56-112 18" fill="url(#vanilla)"/>
+        <path d="M-124 11Q-123 45-88 63M124 11Q123 45 88 63" fill="none" stroke="#fff6e9" stroke-opacity=".64" stroke-width="3"/>
+        <g fill="url(#blush)">
+          <ellipse cx="-85" cy="42" rx="30" ry="17"/><ellipse cx="85" cy="42" rx="30" ry="17"/>
         </g>
-        <path d="M-141 28l-39-6m42 17-34 8m313-19 39-6m-42 17 34 8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        <path d="M-96 43l5-7m5 8 5-7m0 8 5-7M76 43l5-7m4 8 5-7m4 8 5-7" stroke="#fff5e2" stroke-width="3.8" stroke-linecap="round" opacity=".87"/>
+        <g class="eyes">
+          <g class="look">
+            <use xlink:href="#gem" x="-58" y="13"/>
+            <use xlink:href="#gem" x="58" y="13"/>
+            <use xlink:href="#eyeliner"/><use xlink:href="#eyeliner" transform="scale(-1 1)"/>
+          </g>
+        </g>
+        <g class="closed" stroke="#44354c" fill="none" stroke-linecap="round" stroke-width="5">
+          <path d="M-80 16Q-60 31-37 16M37 16Q60 31 80 16"/>
+        </g>
+        <ellipse cy="51" rx="48" ry="37" fill="url(#muzzle)"/>
+        <path d="M-27 51C-20 90 19 90 27 51Q11 39 0 42Q-15 39-27 51Z" fill="#603348"/>
+        <path d="M-15 71Q0 59 15 71Q0 85-15 71" fill="#ff92a4"/>
+        <path d="M-23 54L-17 65L-13 55M13 55L17 65L23 54" fill="#fff9e7"/>
+        <path d="M-43 42C-40 15-19 14 0 24C26 12 44 26 43 42Q40 62 19 60Q6 59 0 50Q-6 60-21 60Q-41 60-43 42" fill="url(#muzzle)"/>
+        <path d="M-17 32C-18 22 18 22 17 32Q16 40 5 43Q0 45-5 43Q-16 40-17 32" fill="url(#nose)"/>
+        <path d="M-10 30Q-5 27 1 28" fill="none" stroke="#ffe4ce" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M-123 30l-36-4m41 17-32 10m273-23 36-4m-41 17 32 10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+        <g id="hat">
+          <path d="M-128-34Q-113-87-16-91Q90-99 134-46C100-5 81-32 49-35Q11-40-39-32Q-101-14-128-34" fill="#a14868" opacity=".23"/>
+          <path d="M-109-51C-96-160 69-161 103-64L112-38Q19-72-110-31Z" fill="url(#bonnet)" stroke="#fff6de" stroke-width="3"/>
+          <path d="M-47-119Q-73-103-76-78M-8-129Q27-129 50-74" stroke="#fff9eb" stroke-opacity=".67" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M-106-64Q-14-95 99-73L106-55Q12-73-112-42Z" fill="url(#ribbon)"/>
+          <path d="M-102-58Q-16-87 100-67" stroke="#fff2ce" stroke-dasharray="4 7" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+          <path d="M-144-55C-110-78-61-47-8-55C54-64 87-86 142-71Q146-42 115-26C91-14 85-49 54-48C11-47-15-21-53-32C-101-53-104-5-135-29Q-149-42-144-55Z" fill="url(#visor)" stroke="#d98184" stroke-width="2"/>
+          <path d="M-147-54C-115-81-59-54-8-62C58-72 96-91 144-74Q137-48 116-39C91-28 85-61 52-58C9-53-22-33-52-43C-97-60-104-19-134-35Q-145-42-147-54Z" fill="url(#brim)" stroke="#fffae7" stroke-width="3.6"/>
+          <path d="M-135-53Q-125-44-110-45M-29-47Q-6-47 29-59" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".87"/>
+          <g transform="translate(-81 -68) rotate(-13)">
+            <path d="M-12 3Q-38 4-45-16Q-20-19-12 3M12 0Q21-25 40-22Q30-2 12 0" fill="#23c8b3" stroke="#e8ffed" stroke-width="2"/>
+            <use xlink:href="#flower"/>
+          </g>
+        </g>
       </g>
     </g>
-  </g></g>
+  </g>
   <path d="M717 281H1320V300H679Z" fill="white" opacity=".66"/>
   <path d="M717 281H1320" stroke="white" stroke-width="4"/>
   <g transform="translate(877 259) rotate(-5)" filter="url(#shadow)"><use xlink:href="#paw"/></g>
