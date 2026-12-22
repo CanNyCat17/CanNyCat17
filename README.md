@@ -1,4 +1,7 @@
-<img src="assets/cannycat.svg" width="100%" alt="CanNyCat · Robotics · Edge AI · Embedded Linux">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cannycat-still.webp">
+  <img src="assets/cannycat.svg" width="100%" alt="CanNyCat · Robotics · Edge AI · Embedded Linux">
+</picture>
 
 **重庆邮电大学 · 2024级本科生**｜集成电路设计与集成系统<br>
 **地瓜机器人 · RDK 生态开发实习生**｜开发者生态部 · 2026.08–至今
