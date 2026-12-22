@@ -2,7 +2,7 @@
 
 **机器人软件 · 端侧 AI · 嵌入式 Linux**
 
-**重庆邮电大学 · 2028 届本科**｜集成电路设计与集成系统  
+**重庆邮电大学 · 2024级本科生**｜集成电路设计与集成系统<br>
 **地瓜机器人 · RDK 生态开发实习生**｜开发者生态部 · 2026.08–至今
 
 关注机器人实机集成、端侧部署与开源交付。
@@ -128,8 +128,8 @@
 <details>
 <summary>论文题名与科研职责</summary>
 
-1. Yunlong Li, Dan Zhang, Taifang Zhang, **CanNyCat**, Peng Wang, Vesna Đorđević, Valery F. Gremenok, Miroslav D. Dramićanin, Chonggeng Ma. [Enhanced luminescence performance of near-infrared phosphor Y₂CaAl₄SiO₁₂: Fe³⁺, Yb³⁺ through energy transfer for anti-counterfeiting applications](https://doi.org/10.1016/j.ceramint.2025.10.342). *Ceramics International*, **51** (2025), 61520–61530.
-2. Taifang Zhang, Dan Zhang, Peng Wang, **CanNyCat**, Mikhail G. Brik, Chonggeng Ma. [Exploring the luminescence mechanism and enabling tunable emission in Sr₃YGa₂O₇.₅: Bi³⁺, Eu³⁺ phosphors for advanced UV-converted white LEDs](https://doi.org/10.1016/j.jlumin.2025.121192). *Journal of Luminescence*, **281** (2025), 121192.
+1. [Enhanced luminescence performance of near-infrared phosphor Y₂CaAl₄SiO₁₂: Fe³⁺, Yb³⁺ through energy transfer for anti-counterfeiting applications](https://doi.org/10.1016/j.ceramint.2025.10.342). *Ceramics International*, **51** (2025), 61520–61530.
+2. [Exploring the luminescence mechanism and enabling tunable emission in Sr₃YGa₂O₇.₅: Bi³⁺, Eu³⁺ phosphors for advanced UV-converted white LEDs](https://doi.org/10.1016/j.jlumin.2025.121192). *Journal of Luminescence*, **281** (2025), 121192.
 
 - **重庆市级大学生创新训练项目｜高效 Cr³⁺掺杂宽带近红外光源的设计及应用研究**（2026 年）：第一负责人，负责项目统筹与材料高通量筛选；研究结构限域、邻位调控与能量传递，面向近红外荧光粉及 LED 器件应用。
 
