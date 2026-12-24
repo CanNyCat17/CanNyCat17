@@ -21,7 +21,7 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong>整机集成与复刻</strong></p>
-<p>共同作者 · <strong>CanNyCat</strong>、<strong>Codex</strong><br>
+<p><strong>CanNyCat × OpenAI&nbsp;Codex</strong><br>
 <strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</p>
 <p><strong>组织 Fork</strong>　<a href="https://github.com/D-Robotics/rdk-x5-microduck">D-&#8288;Robotics</a> · <a href="https://github.com/DevSucceed/rdk-x5-microduck">DevSucceed</a><br>
 <strong>社区收录</strong>　<a href="https://thefaceduck.com/projects/rdk-x5-duck">Faceduck</a> · <a href="https://github.com/joeynyc/awesome-microduck#replicas-and-builds">Awesome Microduck</a></p>
@@ -38,8 +38,10 @@
 <td valign="top">
 <a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
 <details>
-<summary>职责与来源</summary>
-<p>CanNyCat 主导整机装配、舵机总线与 IMU 联调，负责 Linux/Python 控制程序和开源资料整理。<a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
+<summary>分工与来源</summary>
+<p><strong>CanNyCat</strong> 主导整机装配与 Linux/Python 控制程序开发，负责舵机总线与 IMU 联调、实机测试和开源维护。</p>
+<p><strong>OpenAI&nbsp;Codex</strong> 协助编写控制代码和测试用例，核对测试结果，整理复刻手册。</p>
+<p><a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
 <p>基于 <a href="https://github.com/pollen-robotics/microduck">Pollen Robotics MicroDuck</a> 与<a href="https://github.com/fanhao375/microduck-replica-cad">社区飞特结构</a>。</p>
 </details>
 </td>
