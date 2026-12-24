@@ -21,11 +21,17 @@
 <tr>
 <td width="50%" valign="top">
 <p><strong>整机集成与复刻</strong></p>
-<p>作为主要负责人，完成 <strong>15 轴</strong>整机集成，编写 <strong>24 章</strong>复刻手册。</p>
+<p>共同作者 · <strong>CanNyCat</strong>、<strong>Codex</strong><br>
+<strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</p>
+<p><strong>组织 Fork</strong>　<a href="https://github.com/D-Robotics/rdk-x5-microduck">D-&#8288;Robotics</a> · <a href="https://github.com/DevSucceed/rdk-x5-microduck">DevSucceed</a><br>
+<strong>社区收录</strong>　<a href="https://thefaceduck.com/projects/rdk-x5-duck">Faceduck</a> · <a href="https://github.com/joeynyc/awesome-microduck#replicas-and-builds">Awesome Microduck</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>策略与感知部署</strong></p>
-<p>H-Bot 单帧离线推理输出 <strong>50 步 × 8 维</strong>动作序列。Roboto Origin 相机分割约 <strong>19.2 FPS</strong>。</p>
+<p>负责算法适配与板端推理验证，<br>
+完成相机、雷达与麦克风联调。</p>
+<p><strong>H-Bot</strong>　单帧离线推理输出 <strong>50 步 × 8 维</strong>动作序列<br>
+<strong>Roboto Origin</strong>　相机分割实测 120 秒，约 <strong>19.2&nbsp;FPS</strong></p>
 </td>
 </tr>
 <tr>
@@ -33,7 +39,7 @@
 <a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
 <details>
 <summary>职责与来源</summary>
-<p>负责整机装配、舵机总线与 IMU 联调、Linux/Python 控制程序和开源资料整理。<a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
+<p>CanNyCat 主导整机装配、舵机总线与 IMU 联调，负责 Linux/Python 控制程序和开源资料整理。<a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
 <p>基于 <a href="https://github.com/pollen-robotics/microduck">Pollen Robotics MicroDuck</a> 与<a href="https://github.com/fanhao375/microduck-replica-cad">社区飞特结构</a>。</p>
 </details>
 </td>
