@@ -5,6 +5,16 @@
 
 **重庆邮电大学 · 2028届本科生**｜集成电路设计与集成系统
 
+<details>
+<summary><strong>技术栈</strong>　C/C++ · Python · Linux · ROS&nbsp;2 · STM32</summary>
+
+<p><img src="assets/skill-system.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>系统与开发</strong>　C/C++ · Python · Linux · Git · Web 调参</p>
+<p><img src="assets/skill-edge.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>端侧 AI 部署</strong>　PyTorch · ONNX · OpenCV · RDK CPU/BPU · 模型部署与数值校验</p>
+<p><img src="assets/skill-robot.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>机器人软件</strong>　ROS 2 · Nav2 · SLAM · MuJoCo · Jetson 视觉与多机协同</p>
+<p><img src="assets/skill-board.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>嵌入式控制</strong>　STM32/GD32 · FreeRTOS/LVGL · UART/I²C/SPI/CAN · 舵机与 IMU 联调</p>
+
+</details>
+
 ## 代表作品
 
 <table>
@@ -134,10 +144,3 @@
 - **重庆市级大学生创新训练项目｜高效 Cr³⁺掺杂宽带近红外光源的设计及应用研究**（2026 年）：第一负责人，负责项目统筹与材料高通量筛选；研究结构限域、邻位调控与能量传递，面向近红外荧光粉及 LED 器件应用。
 
 </details>
-
-## 技术能力
-
-<p><img src="assets/skill-system.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>系统与开发</strong>　C/C++ · Python · Linux · Git · Web 调参</p>
-<p><img src="assets/skill-edge.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>端侧 AI 部署</strong>　PyTorch · ONNX · OpenCV · RDK CPU/BPU · 模型部署与数值校验</p>
-<p><img src="assets/skill-robot.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>机器人软件</strong>　ROS 2 · Nav2 · SLAM · MuJoCo · Jetson 视觉与多机协同</p>
-<p><img src="assets/skill-board.svg" width="23" align="absmiddle" alt=""> &nbsp;<strong>嵌入式控制</strong>　STM32/GD32 · FreeRTOS/LVGL · UART/I²C/SPI/CAN · 舵机与 IMU 联调</p>
