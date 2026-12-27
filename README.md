@@ -3,9 +3,7 @@
   <img src="assets/cannycat.svg" width="100%" alt="CanNyCat · Robotics · Edge AI · Embedded Linux">
 </picture>
 
-**重庆邮电大学 · 2024级本科生**｜集成电路设计与集成系统<br>
-
-[代表作品](#代表作品) · [竞赛与项目](#竞赛与项目) · [科研成果](#科研成果) · [技术能力](#技术能力)
+**重庆邮电大学 · 2028届本科生**｜集成电路设计与集成系统
 
 ## 代表作品
 
@@ -20,35 +18,25 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><strong>整机集成与复刻</strong></p>
-<p><strong>CanNyCat × OpenAI&nbsp;Codex</strong><br>
-<strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</p>
+<details>
+<summary><strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</summary>
+<p><strong>整机集成与复刻</strong> · CanNyCat × OpenAI&nbsp;Codex</p>
+<p><strong>CanNyCat</strong> 主导整机装配与 Linux/Python 控制程序开发，负责舵机总线与 IMU 联调、实机测试和开源维护。</p>
+<p><strong>OpenAI&nbsp;Codex</strong> 协助编写控制代码和测试用例，核对测试结果，整理复刻手册。</p>
+<p><a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
+<p>基于 <a href="https://github.com/pollen-robotics/microduck">Pollen Robotics MicroDuck</a> 与<a href="https://github.com/fanhao375/microduck-replica-cad">社区飞特结构</a>。</p>
 <p><strong>组织 Fork</strong>　<a href="https://github.com/D-Robotics/rdk-x5-microduck">D-&#8288;Robotics</a> · <a href="https://github.com/DevSucceed/rdk-x5-microduck">DevSucceed</a><br>
 <strong>社区收录</strong>　<a href="https://thefaceduck.com/projects/rdk-x5-duck">Faceduck</a> · <a href="https://github.com/joeynyc/awesome-microduck#replicas-and-builds">Awesome Microduck</a></p>
+</details>
 </td>
 <td width="50%" valign="top">
+<details>
+<summary><strong>π0.5</strong> 离线推理 · 相机分割约 <strong>19.2&nbsp;FPS</strong></summary>
 <p><strong>策略与感知部署</strong></p>
 <p>负责算法适配与板端推理验证，<br>
 完成相机、雷达与麦克风联调。</p>
 <p><strong>H-Bot</strong>　单帧离线推理输出 <strong>50 步 × 8 维</strong>动作序列<br>
 <strong>Roboto Origin</strong>　相机分割实测 120 秒，约 <strong>19.2&nbsp;FPS</strong></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
-<details>
-<summary>分工与来源</summary>
-<p><strong>CanNyCat</strong> 主导整机装配与 Linux/Python 控制程序开发，负责舵机总线与 IMU 联调、实机测试和开源维护。</p>
-<p><strong>OpenAI&nbsp;Codex</strong> 协助编写控制代码和测试用例，核对测试结果，整理复刻手册。</p>
-<p><a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/software">控制源码</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/CURRENT_PROTOTYPE.md">实机记录</a></p>
-<p>基于 <a href="https://github.com/pollen-robotics/microduck">Pollen Robotics MicroDuck</a> 与<a href="https://github.com/fanhao375/microduck-replica-cad">社区飞特结构</a>。</p>
-</details>
-</td>
-<td valign="top">
-<a href="https://github.com/CanNyCat17/hbot-s600-deployment">策略</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600">感知</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">报告</a>
-<details>
-<summary>部署与验证</summary>
 <img src="assets/hbot-s600-showcase.svg" width="100%" alt="H-Bot 固定观测与动作序列推理">
 <p><strong>H-Bot</strong> · 通过板端 SDK 对固定观测执行 LeRobot π0.5 推理。公开去噪速度场采集工具，以及用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
 <img src="assets/s600-showcase.svg" width="100%" alt="Roboto Origin 多模态感知部署流程">
@@ -57,26 +45,34 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<details>
-<summary><strong>双语实板课程</strong></summary>
-<p>交付 RDK X5 / S100 中英文教学视频 <strong>10 条</strong>及配套课件与实板样例。</p>
-<p>S100 的 GPIO/PWM、UART/I²C、SPI 三课共 6 条，X5 与 S100 的 CAN 课程共 4 条。</p>
-<a href="https://github.com/D-Robotics/rdk-course-demos">课程</a> · <a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">SPI 样例</a>
-</details>
+<td valign="top">
+<a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
 </td>
-<td width="50%" valign="top">
-<details>
-<summary><strong>开发者技术支持</strong></summary>
-<p>在地瓜社区复现 SDK、相机与系统问题，结合日志给出排查建议。</p>
-<p>根据启动日志区分烧录与冷启动阶段，核对 NVMe 镜像配置。针对多相机同步，核对触发信号、引脚映射和传感器配置。</p>
-<a href="https://forum.d-robotics.cc/t/topic/35837/3">启动</a> · <a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机</a>
-</details>
+<td valign="top">
+<a href="https://github.com/CanNyCat17/hbot-s600-deployment">策略</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600">感知</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">报告</a>
 </td>
 </tr>
 </table>
 
-## 竞赛与项目
+<details>
+<summary><strong>开发者生态贡献</strong> · 10 条双语实板课程及开发者技术支持</summary>
+
+**双语实板课程**
+
+<p>交付 RDK X5 / S100 中英文教学视频 <strong>10 条</strong>及配套课件与实板样例。</p>
+<p>S100 的 GPIO/PWM、UART/I²C、SPI 三课共 6 条，X5 与 S100 的 CAN 课程共 4 条。</p>
+<a href="https://github.com/D-Robotics/rdk-course-demos">课程</a> · <a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">SPI 样例</a>
+
+**开发者技术支持**
+
+<p>在地瓜社区复现 SDK、相机与系统问题，结合日志给出排查建议。</p>
+<p>根据启动日志区分烧录与冷启动阶段，核对 NVMe 镜像配置。针对多相机同步，核对触发信号、引脚映射和传感器配置。</p>
+<a href="https://forum.d-robotics.cc/t/topic/35837/3">启动</a> · <a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机</a>
+
+</details>
+
+<details>
+<summary><strong>竞赛与项目</strong> · 集创国一、嵌赛国二、西门子杯国二、UPC 金奖、美赛 M 奖等</summary>
 
 <table>
 <thead><tr><th width="568" align="left">赛事</th><th width="205" align="left">奖项</th><th width="73">角&#8288;色</th></tr></thead>
@@ -92,8 +88,7 @@
 </tbody>
 </table>
 
-<details>
-<summary>项目职责与成果</summary>
+**项目职责与成果**
 
 - **[存储芯片 ATE/PAT 生成与验证平台](https://github.com/CanNyCat17/memory-ate-pat-platform)**<br>
   担任软件与 PAT 算法负责人，开发 I²C/SPI 测试向量算法与 Electron 流式生成平台。23LC1024 全容量回归生成 **563 万余行测试向量**。
@@ -123,20 +118,21 @@
 
 </details>
 
-## 科研成果
+<details>
+<summary><strong>科研成果</strong> · SCI 论文共同作者 × 2、市级大创第一负责人</summary>
 
 **2026 重庆市级大学生创新训练项目** · 第&#8288;一&#8288;负&#8288;责&#8288;人
 
 **SCI/SCIE Publications (2)** · Co-author<br>
 [Ceramics International](https://doi.org/10.1016/j.ceramint.2025.10.342) **Q1** · [Journal of Luminescence](https://doi.org/10.1016/j.jlumin.2025.121192) **Q2** <sub>（JCR 2024）</sub>
 
-<details>
-<summary>论文题名与科研职责</summary>
+**论文题名与科研职责**
 
 1. [Enhanced luminescence performance of near-infrared phosphor Y₂CaAl₄SiO₁₂: Fe³⁺, Yb³⁺ through energy transfer for anti-counterfeiting applications](https://doi.org/10.1016/j.ceramint.2025.10.342). *Ceramics International*, **51** (2025), 61520–61530.
 2. [Exploring the luminescence mechanism and enabling tunable emission in Sr₃YGa₂O₇.₅: Bi³⁺, Eu³⁺ phosphors for advanced UV-converted white LEDs](https://doi.org/10.1016/j.jlumin.2025.121192). *Journal of Luminescence*, **281** (2025), 121192.
 
 - **重庆市级大学生创新训练项目｜高效 Cr³⁺掺杂宽带近红外光源的设计及应用研究**（2026 年）：第一负责人，负责项目统筹与材料高通量筛选；研究结构限域、邻位调控与能量传递，面向近红外荧光粉及 LED 器件应用。
+
 </details>
 
 ## 技术能力
