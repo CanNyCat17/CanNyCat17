@@ -58,21 +58,19 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><strong>双语实板课程</strong></p>
-<p>交付 RDK X5 / S100 中英文教学视频 <strong>10 条</strong>及配套课件与实板样例。</p>
-<a href="https://github.com/D-Robotics/rdk-course-demos">课程</a> · <a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">SPI 样例</a>
 <details>
-<summary>课程明细</summary>
+<summary><strong>双语实板课程</strong></summary>
+<p>交付 RDK X5 / S100 中英文教学视频 <strong>10 条</strong>及配套课件与实板样例。</p>
 <p>S100 的 GPIO/PWM、UART/I²C、SPI 三课共 6 条，X5 与 S100 的 CAN 课程共 4 条。</p>
+<a href="https://github.com/D-Robotics/rdk-course-demos">课程</a> · <a href="https://github.com/D-Robotics/rdk-course-demos/commit/0ec329d0f9a62970726ef4c7bfd7cce48921ecdc">SPI 样例</a>
 </details>
 </td>
 <td width="50%" valign="top">
-<p><strong>开发者技术支持</strong></p>
-<p>在地瓜社区复现 SDK、相机与系统问题，结合日志给出排查建议。</p>
-<a href="https://forum.d-robotics.cc/t/topic/35837/3">启动</a> · <a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机</a>
 <details>
-<summary>诊断案例</summary>
+<summary><strong>开发者技术支持</strong></summary>
+<p>在地瓜社区复现 SDK、相机与系统问题，结合日志给出排查建议。</p>
 <p>根据启动日志区分烧录与冷启动阶段，核对 NVMe 镜像配置。针对多相机同步，核对触发信号、引脚映射和传感器配置。</p>
+<a href="https://forum.d-robotics.cc/t/topic/35837/3">启动</a> · <a href="https://forum.d-robotics.cc/t/topic/35836/2">多相机</a>
 </details>
 </td>
 </tr>
