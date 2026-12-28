@@ -6,7 +6,6 @@
 </p>
 
 **重庆邮电大学 · 2028届本科生**｜<sub>集成电路设计与集成系统</sub><br>
-RDK 开发者生态与机器人开源项目开发
 
 <details>
 <summary><strong>技术栈</strong>　C/C++ · Python · Linux · ROS&nbsp;2 · STM32</summary>
