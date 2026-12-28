@@ -1,9 +1,13 @@
+<p align="center">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cannycat-still.webp">
   <img src="assets/cannycat.svg" width="100%" alt="CanNyCat · Robotics · Edge AI · Embedded Linux">
 </picture>
+</p>
 
-**重庆邮电大学 · 2028届本科生**｜集成电路设计与集成系统
+**机器人软件 · 端侧 AI · 嵌入式 Linux**<br>
+**重庆邮电大学 · 2028届本科生**｜<sub>集成电路设计与集成系统</sub><br>
+RDK 开发者生态与机器人开源项目开发
 
 <details>
 <summary><strong>技术栈</strong>　C/C++ · Python · Linux · ROS&nbsp;2 · STM32</summary>
@@ -24,12 +28,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/CanNyCat17/rdk-x5-microduck"><img src="assets/duck-motion.svg" width="100%" alt="RDK X5 Duck 单电池样机实拍"></a></td>
-<td width="50%" valign="top"><a href="assets/s600-projects.svg"><img src="assets/s600-projects.svg" width="100%" alt="RDK S600 · H-Bot 策略推理与 Roboto Origin 多模态感知流程"></a></td>
+<td width="50%" valign="top"><a href="assets/s600-projects.svg"><img src="assets/s600-cover.svg" width="100%" alt="RDK S600 · 策略推理与多模态感知"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top"><strong>15 轴联调</strong><br>2S 航模电池<br><a href="https://github.com/CanNyCat17/rdk-x5-microduck/tree/main/hardware">X5 HAT</a> 设计中</td>
+<td valign="top"><strong>策略与感知部署</strong><br>H-Bot · π0.5<br>分割约 19.2 FPS</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
+</td>
+<td valign="top">
+<a href="https://github.com/CanNyCat17/hbot-s600-deployment">策略</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600">感知</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">报告</a>
+</td>
+</tr>
+</table>
+
 <details>
-<summary><strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</summary>
+<summary><strong>RDK X5 Duck</strong>　<strong>15 轴</strong>整机集成 · <strong>24 章</strong>复刻手册</summary>
 <p><strong>整机集成与复刻</strong> · CanNyCat × OpenAI&nbsp;Codex</p>
 <p><strong>CanNyCat</strong> 主导整机装配与 Linux/Python 控制程序开发，负责舵机总线与 IMU 联调、实机测试和开源维护。</p>
 <p><strong>OpenAI&nbsp;Codex</strong> 协助编写控制代码和测试用例，核对测试结果，整理复刻手册。</p>
@@ -38,34 +54,28 @@
 <p><strong>组织 Fork</strong>　<a href="https://github.com/D-Robotics/rdk-x5-microduck">D-&#8288;Robotics</a> · <a href="https://github.com/DevSucceed/rdk-x5-microduck">DevSucceed</a><br>
 <strong>社区收录</strong>　<a href="https://thefaceduck.com/projects/rdk-x5-duck">Faceduck</a> · <a href="https://github.com/joeynyc/awesome-microduck#replicas-and-builds">Awesome Microduck</a></p>
 </details>
-</td>
-<td width="50%" valign="top">
+
 <details>
-<summary><strong>π0.5</strong> 离线推理 · 相机分割约 <strong>19.2&nbsp;FPS</strong></summary>
+<summary><strong>RDK S600</strong>　<strong>π0.5</strong> 离线推理 · 相机分割约 <strong>19.2&nbsp;FPS</strong></summary>
 <p><strong>策略与感知部署</strong></p>
 <p>负责算法适配与板端推理验证，<br>
 完成相机、雷达与麦克风联调。</p>
 <p><strong>H-Bot</strong>　单帧离线推理输出 <strong>50 步 × 8 维</strong>动作序列<br>
 <strong>Roboto Origin</strong>　相机分割实测 120 秒，约 <strong>19.2&nbsp;FPS</strong></p>
+<a href="assets/s600-projects.svg"><img src="assets/s600-projects.svg" width="100%" alt="RDK S600 · H-Bot 策略推理与 Roboto Origin 多模态感知流程"></a>
+
 <img src="assets/hbot-s600-showcase.svg" width="100%" alt="H-Bot 固定观测与动作序列推理">
 <p><strong>H-Bot</strong> · 通过板端 SDK 对固定观测执行 LeRobot π0.5 推理。公开去噪速度场采集工具，以及用合成动作块检查前缀选择、逐步确认和历史隔离的辅助代码。</p>
 <img src="assets/s600-showcase.svg" width="100%" alt="Roboto Origin 多模态感知部署流程">
 <p><strong>Roboto Origin</strong> · 负责算法适配与板端部署，联调相机、雷达与麦克风，完成 ONNX 数值校验、S600 BPU 推理及 X5/S100 离线适配。YOLO 相机分割持续运行 120 秒，实测约 19.2 FPS，Qwen3-VL 图片问答与 Whisper 转写依次处理。<a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/tree/main/apps/s600_coprocessor">感知部署源码</a></p>
 </details>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/CanNyCat17/rdk-x5-microduck">仓库</a> · <a href="https://github.com/CanNyCat17/rdk-x5-microduck/blob/main/docs/FULL_SOLUTION.md">手册</a> · <a href="https://forum.d-robotics.cc/t/topic/35728/1">教程</a>
-</td>
-<td valign="top">
-<a href="https://github.com/CanNyCat17/hbot-s600-deployment">策略</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600">感知</a> · <a href="https://github.com/CanNyCat17/roboto-origin-rdk-s600/blob/main/docs/S600_COPROCESSOR_DEMO.md">报告</a>
-</td>
-</tr>
-</table>
+
+## 实践与研究
 
 <details>
 <summary><strong>开发者生态贡献</strong> · 10 条双语实板课程及开发者技术支持</summary>
+
+![实板课程与社区支持](assets/rdk-ecosystem-showcase.svg)
 
 **双语实板课程**
 
@@ -85,7 +95,7 @@
 <summary><strong>竞赛与项目</strong> · 集创国一、嵌赛国二、西门子杯国二、UPC 金奖、美赛 M 奖等</summary>
 
 <table>
-<thead><tr><th width="568" align="left">赛事</th><th width="205" align="left">奖项</th><th width="73">角&#8288;色</th></tr></thead>
+<thead><tr><th width="57%" align="left">赛事</th><th width="30%" align="left">奖项</th><th width="13%">角&#8288;色</th></tr></thead>
 <tbody>
 <tr><td><a href="https://github.com/CanNyCat17/memory-ate-pat-platform">2026 全国大学生集成电路创新创业大赛</a></td><td>🥇 <strong>全国一等奖</strong></td><td align="center">成&#8288;员</td></tr>
 <tr><td><a href="https://github.com/CanNyCat17/dual-rdk-x5-materials-ai-robot-lab">2026 全国大学生嵌入式芯片与系统设计竞赛</a></td><td>🥈 <strong>全国二等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
@@ -93,7 +103,7 @@
 <tr><td><a href="https://github.com/CanNyCat17/intelligent-vision-logistics-crane-2026">2026 中国大学生机械工程创新创意大赛物流技术创意赛</a></td><td>🥉 <strong>全国三等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 <tr><td><a href="https://github.com/CanNyCat17/RootScope-AdventureX2026">2026 AdventureX 黑客松</a></td><td>🥈 <strong>地瓜机器人赛道二等奖</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 <tr><td><a href="https://github.com/CanNyCat17/bionic-butterfly-stm32">2026 全国大学生机械创新设计大赛</a></td><td>🥈 <strong>重庆赛区二等奖</strong></td><td align="center">成&#8288;员</td></tr>
-<tr><td><a href="https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics">2026 Mathematical Contest in Modeling</a></td><td>🥇 <strong>Meritorious Winner</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
+<tr><td><a href="https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics">2026 Mathe<wbr>matical Contest in Modeling</a></td><td>🥇 <strong>Merito<wbr>rious Winner</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 <tr><td><a href="https://github.com/CanNyCat17/sasando-digital-resonator">2025 University Physics Competition</a></td><td>🥇 <strong>Gold Medal</strong></td><td align="center"><strong>队&#8288;长</strong></td></tr>
 </tbody>
 </table>
@@ -122,7 +132,7 @@
   担任**队长**，围绕 B 题比较太空电梯与火箭运输方案，开展多目标优化和蒙特卡洛可靠性分析。[完整论文](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/blob/main/paper/2600039.pdf) · [MATLAB 源码](https://github.com/CanNyCat17/mcm-2026-b-lunar-logistics/tree/main/matlab)
 
 - **[Sasando 数字谐振器](https://github.com/CanNyCat17/sasando-digital-resonator)**<br>
-  Team 112 **队长** · Problem A。[官方金奖论文](https://www.uphysicsc.com/2025-GM-A-112.pdf) · [项目源码](https://github.com/CanNyCat17/sasando-digital-resonator)
+  Team 112 **队长** · Problem A。[官方金奖论文](https://www.uphysicsc.com/2025-GM-A-112.pdf) · [项目源码](https://github.com/CanNyCat17/sasando-digital-resonator) · [论文备份](https://github.com/CanNyCat17/sasando-digital-resonator/blob/main/docs/paper.pdf)
 
 <sub>目录依据：嵌入式芯片与系统设计竞赛、“西门子杯”、集创赛、中国大学生机械工程创新创意大赛及机械创新设计大赛均列入《<a href="https://statics.scnu.edu.cn/pics/xsb/2025/0103/1735893141731811.pdf">2024 全国普通高校大学生竞赛分析报告</a>》竞赛目录；物流技术创意赛为机械工程创新创意大赛的<a href="https://www.cmes.org/notice/010c5f85554e440e99d702008b58a26f.html">专项赛</a>。项目标题可点击查看源码与成果。</sub>
 

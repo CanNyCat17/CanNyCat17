@@ -58,6 +58,44 @@
 <path d="M-42 267C155 411 420 259 730 328S1100 386 1396 112L1390 384H-35Z" fill="url(#pulse)" opacity=".20"/>
 <path d="M-23 284C251 446 433 204 807 346" fill="none" stroke="#f9b175" stroke-width="1.8" opacity=".62"/>
 <circle cx="1240" cy="264" r="47" fill="url(#bubble)"/><circle cx="880" cy="13" r="64" fill="url(#bubble)"/><circle cx="22" cy="13" r="30" fill="url(#bubble)"/>
+<!-- Portfolio overlay. The original paths, board, mascot and entire animation stay intact. -->
+<g id="portfolio-paper" opacity=".975">
+
+<defs>
+  <linearGradient id="foliobase" x2="1" y2=".4">
+    <stop stop-color="#0b2036"/><stop offset=".62" stop-color="#113453"/><stop offset="1" stop-color="#125561"/>
+  </linearGradient>
+  <radialGradient id="foliopool">
+    <stop stop-color="#37ddbb" stop-opacity=".27"/><stop offset="1" stop-color="#35b9cc" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="foliopaper" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" stroke="#78d8e7" fill="none" stroke-opacity=".14"/>
+    <circle cx="1" cy="1" r="1.05" fill="#91e7f0" opacity=".35"/>
+  </pattern>
+  <linearGradient id="folioink"><stop stop-color="#0b2139"/><stop offset=".62" stop-color="#0c243a" stop-opacity="0"/></linearGradient>
+  <path id="foliotick" d="M-9 0H9M0 -9V9" fill="none" stroke="#9ff4ed" stroke-width="2"/>
+</defs>
+<rect width="1320" height="348" fill="url(#foliobase)"/>
+<ellipse cx="931" cy="174" rx="415" ry="415" fill="url(#foliopool)"/>
+<rect width="1320" height="348" fill="url(#foliopaper)"/>
+<rect width="1320" height="348" fill="url(#folioink)"/>
+
+<g transform="translate(791 168)" fill="none">
+  <circle r="146" stroke="#66d2cc" stroke-width="1.3" opacity=".42"/>
+  <circle r="136" stroke="#91eade" stroke-width="6" opacity=".47" stroke-dasharray="1.2 10.664"/>
+  <path d="M-104 -104A147 147 0 0 1 0 -147M104 104A147 147 0 0 1 0 147" stroke="#73efdb" stroke-width="3"/>
+</g>
+<g transform="translate(95 47) scale(0.95) skewX(-24)"><path d="M0 0H8V19H0Z" fill="#ffb54b"/><path d="M13 0H21V19H13Z" fill="#56e1c8"/><path d="M26 0H34V19H26Z" fill="#b0f6ef"/></g>
+<text x="144" y="64" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="21" font-weight="bold" letter-spacing="2" fill="#8beddf">CQUPT 2028</text>
+<path d="M68 292H160" stroke="#5ce4ca" stroke-width="5"/>
+<path d="M169 292H398" stroke="#8bf6ee" stroke-opacity=".25" stroke-width="1.4"/>
+<use xlink:href="#foliotick" transform="translate(1276 296)" opacity=".7"/>
+<use xlink:href="#foliotick" transform="translate(964 41)" opacity=".7"/>
+</g>
+<style>
+  #wordmark path {fill:#f7fcff}
+  #fields path {fill:#a3f5e9}
+</style>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
  <path id="trace" d="M491 57H629L662 90H704M548 283H661L700 244H762M1260 139H1284L1322 101M1248 159H1294L1326 127" stroke="white" stroke-width="5.1" opacity=".77"/>
  <use xlink:href="#trace" stroke="url(#pulse)" stroke-width="2" opacity=".68"/>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="name description">
+<title id="name">RDK S600 · 策略推理与多模态感知</title>
+<desc id="description">H-Bot 与 Roboto Origin 的板端推理工作。右侧芯片为计算流程示意，不表示实际板卡布线或封装。</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".45">
+    <stop stop-color="#e5f5ff"/><stop offset=".43" stop-color="#f5fcff"/><stop offset="1" stop-color="#dff7f4"/>
+  </linearGradient>
+  <linearGradient id="ink" x2=".95" y2=".35"><stop stop-color="#124987"/><stop offset="1" stop-color="#027995"/></linearGradient>
+  <linearGradient id="board" x1=".04" x2=".85" y2="1"><stop stop-color="#113762"/><stop offset="1" stop-color="#0e5966"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#5d9ddc"/><stop offset=".54" stop-color="#0a3764"/><stop offset="1" stop-color="#1a7898"/></linearGradient>
+  <linearGradient id="ceramic" x2="1" y2=".3"><stop stop-color="#fffffb"/><stop offset=".65" stop-color="#c3f5ec"/><stop offset="1" stop-color="#55cbcd"/></linearGradient>
+  <linearGradient id="die" x2="1" y2=".95"><stop stop-color="#4492ec"/><stop offset=".62" stop-color="#12b5bc"/><stop offset="1" stop-color="#94f4d2"/></linearGradient>
+  <linearGradient id="sky" x2=".6" y2="1"><stop stop-color="#c1ece9"/><stop offset="1" stop-color="#addcf8"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#559cc4" opacity=".27"/></pattern>
+  <pattern id="squares" width="27" height="27" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="22" height="22" rx="3" fill="#b3f6eb" fill-opacity=".46" stroke="#e6feff" stroke-width="1.5"/></pattern>
+  <clipPath id="page"><rect width="960" height="480" rx="24"/></clipPath>
+  <path id="trace" d="M-54 411H139L178 372H367L411 416H566L656 326M263 -32L371 76H534L572 114H635"/>
+  <path id="star" d="M0 -22Q2 -2 19 0Q2 2 0 22Q-2 2 -19 0Q-2 -2 0 -22"/>
+  <rect id="layer" x="-143" y="-143" width="286" height="286" rx="19"/>
+  <g id="pads" fill="#ffc567">
+    <path id="pin" d="M-109 -143H-99V-123H-109Z"/>
+    <use xlink:href="#pin" x="21"/><use xlink:href="#pin" x="42"/><use xlink:href="#pin" x="63"/><use xlink:href="#pin" x="84"/><use xlink:href="#pin" x="105"/><use xlink:href="#pin" x="126"/><use xlink:href="#pin" x="147"/><use xlink:href="#pin" x="168"/><use xlink:href="#pin" x="189"/><use xlink:href="#pin" x="210"/>
+  </g>
+  <g id="links" stroke="#8de8e7" stroke-width="2" fill="none" opacity=".88">
+    <path d="M-104 -118V-107L-68 -71H-39M-83 -118V-105L-58 -80H-48M-46 -118V-93L-34 -81H-16V-54M-12 -118V-90H4L16 -78V-63M28 -118V-101L46 -83V-64M55 -118V-107L77 -85V-56M93 -118V-95L113 -75V-26"/>
+  </g>
+  <filter id="blur" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="15"/></filter>
+</defs>
+<g clip-path="url(#page)">
+  <rect width="960" height="480" fill="url(#paper)"/>
+  <path d="M500 480Q564 352 532 201Q501 52 607 -10H960V480Z" fill="url(#sky)"/>
+  <rect width="960" height="480" fill="url(#dots)"/>
+  <g stroke-linejoin="round" fill="none">
+    <path d="M26 527Q192 358 376 449T702 460M339 -97Q346 88 564 0" stroke="#b2dbfc" stroke-width="58" opacity=".28"/>
+    <use xlink:href="#trace" stroke="#a4cfea" stroke-width="4"/>
+    <circle cx="367" cy="372" r="8" fill="white" stroke="#13b0a7" stroke-width="4"/>
+    <path d="M500 480Q564 352 532 201Q501 52 607 -10" stroke="#eafaff" stroke-width="13"/>
+    <path d="M515 490Q584 349 551 196Q521 53 627 -10" stroke="#78cfcf" stroke-width="4"/>
+    <path d="M540 419L784 272L987 393M519 351L765 207L986 330M531 291L796 134L981 242M539 210L781 70L981 182" stroke="#ecfffe" stroke-width="3" opacity=".7"/>
+  </g>
+  <g transform="translate(737 256)">
+    <ellipse cy="99" rx="143" ry="62" fill="#0b5d83" opacity=".32" filter="url(#blur)"/>
+    <g transform="translate(0 58) scale(1 .57) rotate(45)">
+      <use xlink:href="#layer" transform="translate(19 19)" fill="#103751"/>
+      <use xlink:href="#layer" transform="translate(9 9)" fill="url(#edge)"/>
+      <use xlink:href="#layer" fill="url(#board)" stroke="#87e8ec" stroke-width="3"/>
+      <g id="side"><use xlink:href="#pads"/><use xlink:href="#links"/></g>
+      <use xlink:href="#side" transform="rotate(90)"/><use xlink:href="#side" transform="rotate(180)"/><use xlink:href="#side" transform="rotate(270)"/>
+    </g>
+    <path d="M-144 -35V56M144 -35V56M0 42V148" stroke="#8bf6e5" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <g transform="translate(0 -6) scale(.77 .439) rotate(45)">
+      <use xlink:href="#layer" transform="translate(26 26)" fill="#156389"/>
+      <use xlink:href="#layer" transform="translate(17 17)" fill="#48b1ba"/>
+      <use xlink:href="#layer" fill="url(#ceramic)" stroke="white" stroke-width="5"/>
+      <rect x="-121" y="-121" width="242" height="242" rx="12" stroke="#1b82a7" stroke-width="3" fill="none"/>
+      <circle cx="-126" cy="-126" r="6" fill="#fcaa31"/>
+    </g>
+    <g transform="translate(0 -70) scale(.58 .332) rotate(45)">
+      <use xlink:href="#layer" transform="translate(27 27)" fill="#0b4b7f"/>
+      <use xlink:href="#layer" transform="translate(18 18)" fill="#168bac"/>
+      <use xlink:href="#layer" fill="url(#die)" stroke="#fff" stroke-width="6"/>
+      <rect x="-108" y="-108" width="216" height="216" fill="url(#squares)"/>
+    </g>
+    <g stroke="#077184" stroke-width="3" fill="none"><path d="M103 -70L151 -118H204"/><circle cx="103" cy="-70" r="6" fill="#ffb23b" stroke="white"/></g>
+  </g>
+  <g font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-weight="900">
+    <rect x="47" y="100" width="9" height="52" rx="4.5" fill="#ff9b22"/>
+    <text x="76" y="146" fill="#12344c" font-size="63" letter-spacing="-2">RDK</text>
+    <text x="36" y="279" fill="url(#ink)" font-size="158" letter-spacing="-7">S600</text>
+    <text x="49" y="345" font-size="36" font-weight="650" fill="#185b76" letter-spacing="3">策略推理 · 多模态感知</text>
+  </g>
+  <use xlink:href="#star" transform="translate(427 151)" fill="#ffad29"/>
+  <use xlink:href="#star" transform="translate(461 121) scale(.59)" fill="#28bcb8"/>
+</g>
+</svg>
